@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>混合品牌矿场 12 项自查清单 — AeroTunnel 矿场体检</title>
+<meta name="description" content="混合品牌矿场 12 项自查清单：对账、矿工名与 IP、钱包白名单、固件来源、矿池配置、拒绝率、功耗温度、分账、权限、加密出口、备份回退。">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html"><span class="logo">A</span> AeroTunnel 矿场体检 <small>MINING AUDIT</small></a>
+    <nav class="links">
+      <a href="index.html">首页</a><a href="index.html#pricing">价格</a><a href="calc.html">对账计算器</a>
+      <a class="btn btn-primary btn-sm" href="index.html#book">预约诊断</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" style="padding-top:44px;padding-bottom:60px">
+  <div class="doc">
+    <span class="kicker">免费资料 · 可打印</span>
+    <h1>混合品牌矿场 12 项自查清单</h1>
+    <p class="lead">适用于蚂蚁 / 神马 / 阿瓦隆 / 水冷机 / GPU 混跑，或代管多个场地的团队。每项写清「怎么查、什么算红旗」。<strong>自查只做检查和记录，不要动钱包私钥或把密码发给任何人。</strong></p>
+    <div class="toolbar">
+      <button class="btn btn-primary btn-sm" onclick="window.print()">打印 / 存为 PDF</button>
+      <a class="btn btn-ghost btn-sm" href="calc.html">打开对账计算器</a>
+      <a class="btn btn-ghost btn-sm" href="index.html#book">约 20 分钟诊断</a>
+    </div>
+
+    <div class="item"><h3>01 · 建立对账基准</h3>
+      <p class="how">取近 3–7 天的矿池结算记录，和矿机端显示算力逐台对照；先记录矿池口径（已结算 / 未结算 / 合并挖矿）。</p>
+      <p class="flag"><b>红旗：</b>矿池端均算力比矿机端持续低 3% 以上；到账差额说不清归因；只拿单日数据下结论。</p></div>
+
+    <div class="item"><h3>02 · 矿工名与 IP 后缀一致</h3>
+      <p class="how">逐台核对矿池里矿工名后缀（<code>{ip4}</code> / <code>{ip3}x{ip4}</code> / 完整 IP）是否与矿机真实 IP 对应；换过 IP、网段、路由器后尤其要查。</p>
+      <p class="flag"><b>红旗：</b>同一后缀出现在两台机器 / 陌生机器；多台矿机共用一个后缀；矿池里出现你没见过的矿工名。</p></div>
+
+    <div class="item"><h3>03 · 钱包白名单核对</h3>
+      <p class="how">列出每个矿工名实际对应的收款钱包（只看前 6 后 4 位即可）；确认全部是你的；记录出现过的未知钱包。</p>
+      <p class="flag"><b>红旗：</b>出现未知钱包地址；某台机器钱包被改过；只有一台机器异常改钱包（抽水典型特征）。</p></div>
+
+    <div class="item"><h3>04 · 固件来源与版本</h3>
+      <p class="how">记下每批机器的固件来源（原厂 / 改版 / 超频）、文件名、版本号、SHA-256 或下载来源；来源不明的别批量刷。</p>
+      <p class="flag"><b>红旗：</b>改版固件来源不可追溯；固件升级后出现新矿工名 / 未知矿池；无法刷回原厂。</p></div>
+
+    <div class="item"><h3>05 · 矿池配置回读</h3>
+      <p class="how">逐台或批量回读主 / 备矿池 URL、端口、矿工名；用工具的「实时回读」对照历史下发记录。</p>
+      <p class="flag"><b>红旗：</b>出现不认识的 backup 矿池；矿池被改成私服 / 陌生域名；配置与台账不一致。</p></div>
+
+    <div class="item"><h3>06 · 算力骤降与异常重启</h3>
+      <p class="how">导出近 7 天算力曲线，标出突然掉 15% 以上或频繁重启的时段，与网络 / 温度 / 改池操作对照。</p>
+      <p class="flag"><b>红旗：</b>每晚固定时段掉算力；单台频繁重启但温度正常；矿池拒绝率同步上升。</p></div>
+
+    <div class="item"><h3>07 · 拒绝率与网络延迟</h3>
+      <p class="how">看矿池侧 share reject 比例与延迟；本地到矿池 / 隧道的 RTT 是否稳定。</p>
+      <p class="flag"><b>红旗：</b>拒绝率 &gt; 2%；大量 stale；RTT 抖动大或丢包；换网络后仍异常。</p></div>
+
+    <div class="item"><h3>08 · 功耗与温度是否匹配</h3>
+      <p class="how">同型号、同频率、同固件对比功耗与温度；检查是否有被降频 / 锁功耗的机器。</p>
+      <p class="flag"><b>红旗：</b>同型号功耗明显偏低但风扇转速正常；实际算力与标称 / 历史值差距 &gt; 5%。</p></div>
+
+    <div class="item"><h3>09 · 分账账本可对账</h3>
+      <p class="how">多钱包分账规则、时间片、累计信用、主备上游，能否导出明细并和矿池账单对上。</p>
+      <p class="flag"><b>红旗：</b>只有汇总没有明细；服务费 worker 与规则分账 worker 混在一起；人工 Excel 对不齐。</p></div>
+
+    <div class="item"><h3>10 · 权限与账号</h3>
+      <p class="how">列出谁有矿机后台、矿池账号、服务器、微信群的权限；离职 / 换人后是否已回收。</p>
+      <p class="flag"><b>红旗：</b>共用密码多年没换；前任运维还能登录；多人共用同一个 2FA。</p></div>
+
+    <div class="item"><h3>11 · 网络出口与加密</h3>
+      <p class="how">矿机到矿池的流量是否经过加密中转 / 隧道？是否有不明 DNS、代理、端口转发或中间人设备？</p>
+      <p class="flag"><b>红旗：</b>矿机明文直连公网且网络不可信；路由器里有陌生转发规则；临时换过公共网络后算力异常。</p></div>
+
+    <div class="item"><h3>12 · 备份与回退</h3>
+      <p class="how">配置、台账、固件是否有备份？换回原厂固件 / 原矿池 / 关隧道能否一键回退？</p>
+      <p class="flag"><b>红旗：</b>改版固件刷完没有原厂包；云备份不完整；回退要拆机。</p></div>
+
+    <div class="note">查完还是对不上？把这份清单和近 7 天矿池 / 矿机数据发给我们，做一次 <a href="index.html#pricing">矿场收益体检</a>（前 5 家 $199，48 小时出报告，不满意 7 天全退）。</div>
+    <p class="small" style="margin-top:16px">本清单为通用运维自查参考，不构成审计结论；不同矿池、币种、合并挖矿与固件的口径会有差异，请以官方文档和实际数据为准。</p>
+  </div>
+</main>
+
+<footer><div class="wrap frow"><div>© 2026 AeroTunnel 矿场体检</div><div><a href="index.html">首页</a></div></div></footer>
+</body>
+</html>

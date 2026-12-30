@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AeroTunnel 矿场体检 — 48 小时查清矿场收益差额</title>
+<meta name="description" content="面向混合品牌矿场与托管/代管团队的矿场收益体检：预期 vs 实收对账、钱包/矿池/固件配置核对、抽水异常线索、修复清单。48 小时交付，不索要私钥。">
+<meta property="og:title" content="AeroTunnel 矿场体检 — 48 小时查清矿场收益差额">
+<meta property="og:description" content="矿场收益对不上账？先做一次可核对的体检。远程交付，不索要私钥。">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><span class="logo">A</span> AeroTunnel 矿场体检 <small>MINING AUDIT</small></a>
+    <nav class="links">
+      <a href="#deliver">体检内容</a>
+      <a href="#process">交付流程</a>
+      <a href="#pricing">价格</a>
+      <a href="#faq">常见问题</a>
+      <a href="checklist.html">免费自查</a>
+      <a class="btn btn-primary btn-sm" href="#book">预约诊断</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="badge"><i></i> 面向混合品牌矿场 · 托管 / 代管团队</span>
+      <h1>矿场收益对不上账？<br>先做一次<em>收益体检</em>。</h1>
+      <p class="lead">48 小时内给你一份能核对的报告：<strong>预期产出 vs 矿池实收</strong>的差额在哪、钱包 / 矿池 / 固件配置有没有异常、下一步怎么修。远程交付，<strong>不索要私钥</strong>。</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#book">预约 20 分钟运营诊断 →</a>
+        <a class="btn btn-ghost" href="checklist.html">先看免费自查清单</a>
+      </div>
+      <ul class="ticks">
+        <li>资料齐 48 小时交付</li>
+        <li>7 天不满意全额退</li>
+        <li>USD 计价 · 支持 USDT</li>
+        <li>0 私钥索取</li>
+      </ul>
+    </div>
+
+    <aside class="report" aria-label="体检报告示意">
+      <div class="rhead"><span>AUDIT REPORT · 脱敏示意</span><span>48h</span></div>
+      <div class="rrow"><span>矿机端名义算力</span><span>1.00×</span></div>
+      <div class="rrow"><span>矿池端 24h 平均算力</span><span class="warn">0.88×</span></div>
+      <div class="bar"><i></i></div>
+      <div class="rrow"><span>理论应得（近 7 日）</span><span>按矿池口径</span></div>
+      <div class="rrow"><span>实际到账（已结算）</span><span class="bad">−5.6%</span></div>
+      <div class="rrow"><span>待解释项</span><span class="warn">3 项</span></div>
+      <div class="rnote">示意数据，仅用于说明报告形式。真实报告只使用你授权提供的数据，并逐项标注证据、限制与待核实项。</div>
+    </aside>
+  </div>
+</section>
+
+<!-- PAIN -->
+<section id="pain">
+  <div class="wrap">
+    <span class="kicker">你可能正在经历</span>
+    <h2>这些事，账上不会自己说话</h2>
+    <div class="grid g4" style="margin-top:22px">
+      <div class="card"><span class="num">01</span><h3>算力没掉，到账少了</h3><p>难度、手续费、拒绝率、结算周期，还是别的？没有对账基准，只能靠感觉。</p></div>
+      <div class="card"><span class="num">02</span><h3>多品牌混跑，三本账</h3><p>蚂蚁、神马、阿瓦隆、水冷卡混在一起，三套工具各看一部分，异常要跑现场。</p></div>
+      <div class="card"><span class="num">03</span><h3>怀疑固件切钱包</h3><p>用过改版 / 超频固件，总担心算力被抽，却没有证据，不敢乱动。</p></div>
+      <div class="card"><span class="num">04</span><h3>分账对不上</h3><p>多钱包分账、代管客户结算，时间片与累计差额说不清，全靠表格硬对。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- DELIVERABLES -->
+<section id="deliver">
+  <div class="wrap">
+    <span class="kicker">体检查什么</span>
+    <h2>四个交付物，一份能执行的报告</h2>
+    <p class="lead" style="margin-bottom:24px">不是"看一眼截图给建议"。每一项结论都对应你提供的原始数据、计算口径和限制说明。</p>
+    <div class="grid g4">
+      <div class="card"><span class="num">01</span><h3>收益对账</h3><p>用矿池结算数据与矿机端数据，算「理论应得 vs 实际到账」，定位差额（口径不同会分开列）。</p></div>
+      <div class="card"><span class="num">02</span><h3>配置与钱包核对</h3><p>矿工名与 IP 后缀一致性、主备矿池、钱包白名单与异常地址线索、分账规则回读。</p></div>
+      <div class="card"><span class="num">03</span><h3>固件与异常线索</h3><p>固件来源与版本、异常重启 / 算力骤降、可疑配置命中；只给证据与概率，不吓唬。</p></div>
+      <div class="card"><span class="num">04</span><h3>修复清单 + 解读</h3><p>先止血 vs 长期项，怎么并行、怎么回退；附 30 分钟线上解读，策略由你定。</p></div>
+    </div>
+    <div class="note">也可以先做免费自查：<a href="checklist.html">《混合品牌矿场 12 项自查清单》</a> · <a href="calc.html">收益对账快速计算器</a>。</div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process">
+  <div class="wrap">
+    <span class="kicker">交付流程</span>
+    <h2>从预约到拿报告，四步</h2>
+    <div class="steps" style="margin-top:22px;max-width:860px">
+      <div class="step"><div><h3>预约 20 分钟运营诊断（免费）</h3><p>聊清场地规模、品牌/固件、现状工具与最痛的问题；不匹配我们会直接说。</p></div></div>
+      <div class="step"><div><h3>发资料清单并付款</h3><p>按模板导出 / 截图（脱敏即可）；<strong>永远不要发私钥、助记词、矿池或后台密码</strong>。</p></div></div>
+      <div class="step"><div><h3>48 小时出报告</h3><p>中文报告（可附英文摘要）；结论先行，证据、计算口径、限制与待核实项分开写。</p></div></div>
+      <div class="step"><div><h3>30 分钟解读 + 下一步</h3><p>一起过一遍结果；你可以选自己修，或让我们用 AeroTunnel 做上线陪跑。</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing">
+  <div class="wrap">
+    <span class="kicker">价格</span>
+    <h2>先体检，再决定要不要上工具</h2>
+    <p class="lead" style="margin-bottom:26px">全部 USD 计价。USDT（TRC20）优先，也可支付宝 / 微信。成交后发付款单，不公开张贴收款码。</p>
+    <div class="grid g3">
+      <div class="card price hot">
+        <span class="tag">主推 · 前 5 家体验价</span>
+        <h3>矿场收益体检</h3>
+        <div class="amount">$199 <small>/ 次</small> <span class="old">$299</span></div>
+        <ul>
+          <li>48 小时交付完整报告</li>
+          <li>30 分钟线上解读</li>
+          <li>适合 50–500 台、混合品牌或代管 ≥1 个场地</li>
+          <li>不满意 7 天全额退款</li>
+        </ul>
+        <div class="spacer"></div>
+        <a class="btn btn-primary" href="#book">预约体检</a>
+      </div>
+      <div class="card price">
+        <h3>AeroTunnel 上线陪跑</h3>
+        <div class="amount">$999 <small>/ 站</small></div>
+        <ul>
+          <li>远程部署 / 迁移 + 多品牌群控配置</li>
+          <li>Pro 首月授权 + 30 天陪跑</li>
+          <li>先并行、可回退，验证通过再切换</li>
+          <li>体检费 100% 抵扣</li>
+        </ul>
+        <div class="spacer"></div>
+        <a class="btn btn-ghost" href="#book">聊聊陪跑</a>
+      </div>
+      <div class="card price">
+        <h3>多站点 Pro 托管</h3>
+        <div class="amount">$299 <small>/ 站 / 月起</small></div>
+        <ul>
+          <li>多站点、权限、分账账本、审计</li>
+          <li>月毛产出约 $36–120 万档；更大规模另议</li>
+          <li>基础加密中转 0.2% 起（试点口径以确认单为准）</li>
+          <li>优先支持与上线陪跑</li>
+        </ul>
+        <div class="spacer"></div>
+        <a class="btn btn-ghost" href="#book">索取试点方案</a>
+      </div>
+    </div>
+    <p class="small" style="margin-top:16px">价格与范围为当前测试锚点，最终以双方确认的报价单 / 确认单为准。</p>
+  </div>
+</section>
+
+<!-- WHY -->
+<section id="why">
+  <div class="wrap">
+    <span class="kicker">为什么是我们</span>
+    <h2>一线矿场运维者 + 自研工具</h2>
+    <div class="grid g3" style="margin-top:22px">
+      <div class="card"><h3>不是纯咨询</h3><p>AeroTunnel 作者团队：纯 Go、零第三方依赖、单文件自托管；报告里发现的问题，能用同一套工具落地。</p></div>
+      <div class="card"><h3>工具 + 服务闭环</h3><p>加密中转、多品牌矿机群控、分账账本、固件抽水护盾——从诊断到修复不换人。</p></div>
+      <div class="card"><h3>只讲证据</h3><p>没有同条件实测，不发布"比某竞品更好"的结论；不承诺"100% 发现抽水"，只给证据、概率与限制。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <span class="kicker">常见问题</span>
+    <h2>你可能想先问清楚的事</h2>
+    <div style="margin-top:22px;max-width:900px">
+      <details open><summary>需要我先装什么软件吗？</summary><p>不需要。体检阶段只需要你按模板提供矿池账单 / 矿机列表 / 配置导出（截图也行，脱敏即可）。有 AeroTunnel 的「AI 诊断包」更好，能省一半时间；没有也能做。</p></details>
+      <details><summary>支持哪些矿机？</summary><p>工具体系：蚂蚁 / 神马 / 阿瓦隆完整群控，茉莉、金贝、iPollo、冰河、Bitdeer、Auradine 与通用 4028 只读遥测；GPU 矿机在扩展中。体检以你实际提供的数据为准，能力边界会在报告里写清。</p></details>
+      <details><summary>要交私钥或后台密码吗？</summary><p>不要，永远不要。只需要矿工名 / 钱包尾号、账单导出、配置截图；任何要你私钥、助记词、验证码的人都是骗子。</p></details>
+      <details><summary>多久出结果？</summary><p>资料齐后 48 小时内交报告，随后约 30 分钟线上解读。加急可单独商量。</p></details>
+      <details><summary>不满意怎么办？</summary><p>报告交付后 7 天内不满意，全额退款；资料齐后 48 小时未交付同样全退。</p></details>
+      <details><summary>AeroTunnel 是开源软件吗？</summary><p>源码可见、非开源（AeroTunnel Source-Available License 1.0）：允许查看、构建与自用；商用授权与技术支持请联系我们。</p></details>
+      <details><summary>和 VIPORMiner 比怎么样？</summary><p>没有同条件实测前，我们不做"更好"的结论。我们的差异点是把混合品牌群控、对账与抽水处置放进同一套自托管系统；你可以两边都了解后自己比较。</p></details>
+      <details><summary>怎么付款？</summary><p>USD 计价。优先 <strong>USDT（TRON / TRC20）</strong>，也可支付宝 / 微信；确认成交后发付款单（含收款地址 / 收款码）。</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- BOUNDARY -->
+<section id="boundary">
+  <div class="wrap">
+    <span class="kicker">边界与红线</span>
+    <h2>我们做什么，不做什么</h2>
+    <div class="grid g2" style="margin-top:20px">
+      <div class="card"><h3>我们会做的</h3><p>基于你授权的数据做对账与配置核对；给证据、概率、限制和修复选项；数据默认 30 天后删除原件。</p></div>
+      <div class="card"><h3>我们不会做的</h3><p>不索要私钥 / 助记词 / 后台密码；不做"匿名 / 绕过监管 / 不可检测"方案；不承诺"100% 发现抽水、100% 追回"。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOK -->
+<section id="book">
+  <div class="wrap">
+    <span class="kicker">预约</span>
+    <h2>预约 20 分钟运营诊断（免费）</h2>
+    <p class="lead">填完点「生成预约邮件」会自动打开你的邮箱客户端；也可以直接发邮件到 <a href="mailto:yujie55555@gmail.com">yujie55555@gmail.com</a>（标题写「矿场体检」），或加 QQ：<strong>3440413</strong>。</p>
+    <div class="grid g2" style="margin-top:24px;align-items:start">
+      <form class="form" id="bookForm">
+        <div><label for="f-name">怎么称呼你</label><input id="f-name" placeholder="例：老张"></div>
+        <div><label for="f-contact">联系方式（邮箱 / QQ / TG 任一）</label><input id="f-contact" placeholder="例：tg @xxx 或邮箱"></div>
+        <div><label for="f-scale">矿机数量或月毛产出档位</label>
+          <select id="f-scale">
+            <option value="">请选择</option>
+            <option>50 台以下</option>
+            <option>50–200 台</option>
+            <option>200–500 台</option>
+            <option>500 台以上 / 代管多场地</option>
+            <option>月毛产出 $12 万以上</option>
+          </select>
+        </div>
+        <div><label for="f-brand">主要品牌 / 固件</label><input id="f-brand" placeholder="例：蚂蚁+神马，原厂/改版固件"></div>
+        <div class="full"><label for="f-pain">现在最想解决的问题</label><textarea id="f-pain" placeholder="例：近两周算力没掉，但 F2Pool 到账比预期少 6%，怀疑固件或配置有问题"></textarea></div>
+        <div class="full" style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">
+          <button type="submit" class="btn btn-primary">生成预约邮件 →</button>
+          <button type="button" class="btn btn-ghost" id="copyBtn">复制预约内容</button>
+          <span class="small" id="formMsg"></span>
+        </div>
+        <p class="small full" style="margin:0">本页面不收集、不上传任何数据；表单只在你的浏览器里拼好一封邮件。请勿填写私钥、助记词、密码或完整钱包地址。</p>
+      </form>
+      <div class="card">
+        <h3>直接联系</h3>
+        <p style="margin-bottom:6px">邮箱：<a href="mailto:yujie55555@gmail.com">yujie55555@gmail.com</a></p>
+        <p style="margin-bottom:6px">QQ：<strong>3440413</strong></p>
+        <p style="margin-bottom:6px">GitHub：<a href="https://github.com/jet55555" rel="noopener">@jet55555</a> · <a href="https://github.com/jet55555/AeroTunnel" rel="noopener">AeroTunnel 仓库</a></p>
+        <div class="note" style="margin-top:14px">防骗提示：我们不会主动私聊催你付款，不会索要私钥 / 助记词 / 验证码，不会要求远程控制你的电脑来"看钱包"。付款前请核对收款地址首尾字符。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap frow">
+    <div>© 2026 AeroTunnel 矿场体检 · AeroTunnel Mining Audit</div>
+    <div>免费自查：<a href="checklist.html">12 项自查清单</a> · <a href="calc.html">收益对账计算器</a> · <a href="https://github.com/jet55555" rel="noopener">GitHub</a></div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var form = document.getElementById('bookForm');
+  var msg = document.getElementById('formMsg');
+  function buildText(){
+    var v = function(id){ var e = document.getElementById(id); return (e && e.value || '').trim(); };
+    return [
+      '称呼：' + (v('f-name') || '（未填）'),
+      '联系方式：' + (v('f-contact') || '（未填）'),
+      '规模档位：' + (v('f-scale') || '（未填）'),
+      '主要品牌/固件：' + (v('f-brand') || '（未填）'),
+      '最想解决的问题：' + (v('f-pain') || '（未填）'),
+      '',
+      '来源：AeroTunnel 矿场体检落地页'
+    ].join('\n');
+  }
+  if (form) {
+    form.addEventListener('submit', function(ev){
+      ev.preventDefault();
+      var body = encodeURIComponent(buildText());
+      var subject = encodeURIComponent('矿场体检预约');
+      window.location.href = 'mailto:yujie55555@gmail.com?subject=' + subject + '&body=' + body;
+      msg.textContent = '已打开邮箱；没反应就点「复制预约内容」发邮件或 QQ 3440413';
+    });
+  }
+  var copyBtn = document.getElementById('copyBtn');
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function(){
+      var t = buildText();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(t).then(function(){ msg.textContent = '已复制，粘贴到邮件 / QQ / 微信发给我们即可'; });
+      } else {
+        var ta = document.createElement('textarea'); ta.value = t; document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); msg.textContent = '已复制'; } catch(e){ msg.textContent = '复制失败，请手动选择'; }
+        document.body.removeChild(ta);
+      }
+    });
+  }
+})();
+</script>
+</body>
+</html>
