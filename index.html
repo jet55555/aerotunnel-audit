@@ -3,26 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AeroTunnel 矿场体检 — 48 小时查清矿场收益差额</title>
-<meta name="description" content="面向混合品牌矿场与托管/代管团队的矿场收益体检：预期 vs 实收对账、钱包/矿池/固件配置核对、抽水异常线索、修复清单。48 小时交付，不索要私钥。">
-<meta property="og:title" content="AeroTunnel 矿场体检 — 48 小时查清矿场收益差额">
-<meta property="og:description" content="矿场收益对不上账？先做一次可核对的体检。远程交付，不索要私钥。">
+<title>AeroTunnel 2.x — 一个后台，管好所有矿场与矿机 | 矿场群控 + 加密隧道</title>
+<meta name="description" content="AeroTunnel 2.1.11 已上线：多站点矿场群控 + 双端加密隧道 + 固件抽水护盾，一个浏览器后台批量改池、重启、点灯、诊断，逐台回传结果与审计。纯 Go 约 7 MB 自托管；30 天免费试用，矿场收益体检 $199 起。">
+<meta property="og:title" content="AeroTunnel 2.x — 一个后台，管好所有矿场与矿机">
+<meta property="og:description" content="不用开多个远程窗口，不用在每个网关装各品牌群控软件。选站点 → 选矿机 → 下发任务 → 逐台出结果。2.1.11 已上线，30 天免费试用。">
 <meta property="og:type" content="website">
+<meta name="theme-color" content="#070d18">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="#top"><span class="logo">A</span> AeroTunnel 矿场体检 <small>MINING AUDIT</small></a>
+    <a class="brand" href="#top"><span class="logo">A</span> AeroTunnel 矿场运维 <small>MINING OPS</small></a>
     <nav class="links">
-      <a href="#deliver">体检内容</a>
-      <a href="#product">软件卖点</a>
-      <a href="#process">交付流程</a>
+      <a href="#compare">旧方式对比</a>
+      <a href="#capabilities">2.1.11 能力</a>
+      <a href="#demo">演示动线</a>
       <a href="#pricing">价格</a>
       <a href="#faq">常见问题</a>
       <a href="checklist.html">免费自查</a>
-      <a class="btn btn-primary btn-sm" href="#book">预约诊断</a>
+      <a class="btn btn-primary btn-sm" href="#book">预约演示</a>
     </nav>
   </div>
 </header>
@@ -33,30 +34,41 @@
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <span class="badge"><i></i> 面向混合品牌矿场 · 托管 / 代管团队</span>
-      <h1>矿场收益对不上账？<br>先做一次<em>收益体检</em>。</h1>
-      <p class="lead">48 小时内给你一份能核对的报告：<strong>预期产出 vs 矿池实收</strong>的差额在哪、钱包 / 矿池 / 固件配置有没有异常、下一步怎么修。远程交付，<strong>不索要私钥</strong>。</p>
+      <span class="badge"><i></i> AeroTunnel 2.1.11 已上线 · 加密隧道 + 矿机群控二合一</span>
+      <h1>一个后台，<br><em>管好所有矿场与矿机</em></h1>
+      <div class="hero-sub"><span>算力不丢</span><span>矿机好管</span><span>数据自持</span></div>
+      <p class="lead">不用开多个远程窗口，不用在每个网关装各品牌群控软件。AeroTunnel 2.x 把<strong>加密隧道 + 矿机群控</strong>收进一个自建后台：<strong>选站点 → 选矿机 → 下发任务 → 逐台出结果</strong>。</p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="#book">预约 20 分钟运营诊断 →</a>
+        <a class="btn btn-primary" href="#book">预约演示 · 领 30 天试用 →</a>
         <a class="btn btn-ghost" href="checklist.html">先看免费自查清单</a>
       </div>
       <ul class="ticks">
-        <li>资料齐 48 小时交付</li>
-        <li>7 天不满意全额退</li>
+        <li>2.1.11 已上线</li>
+        <li>30 天全功能免费试用（限 2 站点 / 50 台）</li>
+        <li>纯 Go · 约 7 MB 单文件</li>
+        <li>数据在你自己 VPS</li>
         <li>USD 计价 · 支持 USDT</li>
-        <li>0 私钥索取</li>
       </ul>
     </div>
 
-    <aside class="report" aria-label="体检报告示意">
-      <div class="rhead"><span>AUDIT REPORT · 脱敏示意</span><span>48h</span></div>
-      <div class="rrow"><span>矿机端名义算力</span><span>1.00×</span></div>
-      <div class="rrow"><span>矿池端 24h 平均算力</span><span class="warn">0.88×</span></div>
-      <div class="bar"><i></i></div>
-      <div class="rrow"><span>理论应得（近 7 日）</span><span>按矿池口径</span></div>
-      <div class="rrow"><span>实际到账（已结算）</span><span class="bad">−5.6%</span></div>
-      <div class="rrow"><span>待解释项</span><span class="warn">3 项</span></div>
-      <div class="rnote">示意数据，仅用于说明报告形式。真实报告只使用你授权提供的数据，并逐项标注证据、限制与待核实项。</div>
+    <aside class="mock" aria-label="AeroTunnel 2.x 后台示意（脱敏 mock 数据）">
+      <div class="mock-top"><span class="dots"><i></i><i></i><i></i></span><span>AeroTunnel 2.x 后台 · 脱敏 mock</span></div>
+      <div class="mock-title"><b>矿场群控</b><span class="pill">2.1.11 已上线</span></div>
+      <div class="mock-stats">
+        <div class="mstat"><b class="good">3 / 3</b><span>站点代理在线</span></div>
+        <div class="mstat"><b>128</b><span>纳管矿机（示例）</span></div>
+        <div class="mstat"><b>4</b><span>待处理异常（示例）</span></div>
+      </div>
+      <div class="mock-filter"><span class="chip on">全部站点</span><span class="chip bad">离线 2</span><span class="chip bad">零算力 1</span><span class="chip bad">高温 1</span></div>
+      <div class="mtask">
+        <div class="mrow"><span class="ic warn">!</span><span class="t">只读刷新 · 站点 A / B / C</span><span class="res warn">126 / 128 成功 · 2 台离线</span></div>
+        <div class="mrow"><span class="ic ok">✓</span><span class="t">点灯 · 站点 A</span><span class="res good">4 / 4 成功</span></div>
+        <div class="mrow"><span class="ic ok">✓</span><span class="t">按模板改池 · 站点 B</span><span class="res good">36 / 36 成功</span></div>
+        <div class="mrow"><span class="ic warn">!</span><span class="t">重启 · 站点 C</span><span class="res warn">11 / 12 成功 · 1 台离线</span></div>
+        <div class="mrow"><span class="ic ok">✓</span><span class="t">站点本机诊断包 · 站点 C</span><span class="res good">已生成</span></div>
+      </div>
+      <div class="mock-foot"><span>任务中心：逐台结果 + 操作审计</span><span>库存 CSV 导出</span></div>
+      <div class="rnote">示例数据仅用于说明界面结构，不代表任何真实现场、矿工名、IP 或后台地址。</div>
     </aside>
   </div>
 </section>
@@ -65,61 +77,246 @@
 <section id="pain">
   <div class="wrap">
     <span class="kicker">你可能正在经历</span>
-    <h2>这些事，账上不会自己说话</h2>
-    <div class="grid g4" style="margin-top:22px">
-      <div class="card"><span class="num">01</span><h3>算力没掉，到账少了</h3><p>难度、手续费、拒绝率、结算周期，还是别的？没有对账基准，只能靠感觉。</p></div>
-      <div class="card"><span class="num">02</span><h3>多品牌混跑，三本账</h3><p>蚂蚁、神马、阿瓦隆、水冷卡混在一起，三套工具各看一部分，异常要跑现场。</p></div>
-      <div class="card"><span class="num">03</span><h3>怀疑固件切钱包</h3><p>用过改版 / 超频固件，总担心算力被抽，却没有证据，不敢乱动。</p></div>
-      <div class="card"><span class="num">04</span><h3>分账对不上</h3><p>多钱包分账、代管客户结算，时间片与累计差额说不清，全靠表格硬对。</p></div>
+    <h2>管 5 个矿场，还在开 5 个远程桌面？</h2>
+    <p class="lead">以前的远程运维：开好几个远程管理窗口 → 逐个连到矿场网关 → 在每个网关再打开蚂蚁、神马、阿瓦隆各自不同的群控软件 → 切品牌、切工具、导表格、人工汇总。</p>
+    <div class="grid g2" style="margin-top:24px">
+      <div class="card old">
+        <span class="num">以前的远程运维</span>
+        <h3>5 个矿场 = 5 个远程桌面 × 2–3 套厂商群控</h3>
+        <ol class="chain">
+          <li>5 个矿场开 5 个远程桌面，每个桌面再开两三套厂商群控</li>
+          <li>改一次矿池要在多个软件间切换核对</li>
+          <li>半夜掉算力：连远程 + 开工具 + 找密码</li>
+          <li>交接班靠截图，状态靠人工汇总</li>
+          <li>托管客户问状态，要重新逐个查</li>
+        </ol>
+      </div>
+      <div class="card new">
+        <span class="num">现在的 AeroTunnel 2.x</span>
+        <h3>一个浏览器后台，任务直接下发到站点</h3>
+        <ol class="chain">
+          <li>全部矿场、全部品牌矿机一屏纳管</li>
+          <li>站点在线就能看脱敏库存聚合</li>
+          <li>选站点 → 筛异常 → 勾选矿机 → 下发任务</li>
+          <li>改池、重启、点灯、功耗、诊断直接从后台下发</li>
+          <li>逐台回传成功 / 失败原因，操作留审计；交接有据可查</li>
+        </ol>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- DELIVERABLES -->
-<section id="deliver">
+<!-- COMPARE -->
+<section id="compare">
   <div class="wrap">
-    <span class="kicker">体检查什么</span>
-    <h2>四个交付物，一份能执行的报告</h2>
-    <p class="lead" style="margin-bottom:24px">不是"看一眼截图给建议"。每一项结论都对应你提供的原始数据、计算口径和限制说明。</p>
-    <div class="grid g4">
+    <span class="kicker">旧方式 vs AeroTunnel 2.x</span>
+    <h2>5 个远程桌面 + 几套厂商群控，对比 1 个后台</h2>
+    <p class="lead" style="margin-bottom:0">下面只对比「工作方式与工具形态」，不点名具体竞品；没有同条件实测前，不做「比某家更快 / 更强」的绝对结论。</p>
+    <div class="tblwrap">
+      <table class="cmp">
+        <thead><tr><th>维度</th><th>多远程窗口 + 厂商群控</th><th>AeroTunnel 2.x</th></tr></thead>
+        <tbody>
+          <tr><td>打开方式</td><td>开多个远程桌面 / 远程管理窗口，逐个连到矿场网关</td><td>一个浏览器后台，直接进入全部站点</td></tr>
+          <tr><td>群控工具</td><td>每个网关再打开蚂蚁、神马、阿瓦隆各自群控软件</td><td>2.1.11 矿场群控内置，多品牌一个入口</td></tr>
+          <tr><td>多品牌混跑</td><td>切品牌、切工具、导表格、人工汇总</td><td>多品牌统一纳管，按站点 / 状态筛选</td></tr>
+          <tr><td>批量操作</td><td>在多个软件间分别重复操作、逐台核对</td><td>选站点 / 筛矿机后批量下发：改池、重启、点灯、功耗、标签</td></tr>
+          <tr><td>结果与留痕</td><td>截图、聊天记录、人工台账，事后难追溯</td><td>任务预检、幂等创建、逐台结果、失败原因、操作审计</td></tr>
+          <tr><td>响应速度</td><td>连远程 + 开工具 + 找密码，半夜更慢</td><td>站点在线即可下发；只读刷新 / 点灯 / 重启 / 改池直接到站点</td></tr>
+          <tr><td>人员门槛</td><td>要熟悉多套软件和多个网关，交接班靠截图</td><td>一个后台一套流程，交接看任务记录与审计</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="small" style="margin-top:12px">对比的是工作方式，不是同条件性能实测；具体体验以脱敏演示或本地 mock 为准。</p>
+  </div>
+</section>
+
+<!-- CAPABILITIES 2.1.11 -->
+<section id="capabilities">
+  <div class="wrap">
+    <span class="kicker">AeroTunnel 2.1.11 · 已上线</span>
+    <h2>矿场群控：一个后台，任务直接下发到站点</h2>
+    <p class="lead">不用在每个网关再开厂商群控。多站点代理在线情况、脱敏库存聚合、受控任务与逐台结果，都在一个浏览器后台里。</p>
+    <div class="grid g3" style="margin-top:24px">
+      <div class="card">
+        <span class="num">01 · 多站点</span>
+        <h3>代理在线 + 脱敏库存聚合</h3>
+        <ul class="clean">
+          <li>多站点代理统一管理，在线状态一屏可见</li>
+          <li>库存按站点脱敏聚合，全部矿场一屏纳管</li>
+          <li>按站点筛选离线 / 零算力 / 高温异常</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="num">02 · 受控任务</span>
+        <h3>从后台下发到站点</h3>
+        <ul class="clean">
+          <li>只读刷新、点灯 / 熄灯、功耗模式、重启、机位标签</li>
+          <li>按站点本地矿池模板 / 自定义参数批量改池</li>
+          <li>无目标网段扫描、站点本机诊断包、库存 CSV 导出</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="num">03 · 安全与审计</span>
+        <h3>高风险默认关闭，全程留痕</h3>
+        <ul class="clean">
+          <li>双端签名鉴权；任务预检、幂等创建</li>
+          <li>逐台结果与失败原因，操作审计留痕</li>
+          <li>网络 / IP 高风险配置默认关闭，需双端开启；维护窗口内执行并留审计</li>
+          <li>不开放固件写入与自动排程</li>
+        </ul>
+      </div>
+    </div>
+    <p class="small" style="margin-top:12px">远程任务依赖站点在线；站点需部署 AeroTunnel 客户端 / 控制代理。</p>
+
+    <h3 class="subhead" id="matrix">多品牌能力矩阵：只读品牌如实标注</h3>
+    <p class="small" style="margin:6px 0 0">只读品牌不承诺控制类写入；具体机型 / 固件支持以实际能力矩阵与演示为准。不开放固件写入，不承诺固件刷写。</p>
+    <div class="tblwrap">
+      <table class="cmp matrix">
+        <thead><tr><th>品牌 / 协议</th><th>能力级别</th><th>说明</th></tr></thead>
+        <tbody>
+          <tr><td>蚂蚁 Antminer</td><td><span class="yes">完整群控</span></td><td>扫描、批量改池、批量改网络（静态 / DHCP）、点灯、功耗模式、重启、机位标签、本地免密进后台、故障提示、诊断包</td></tr>
+          <tr><td>神马 Whatsminer（含 API 2.2.3 水冷）</td><td><span class="yes">完整群控</span></td><td>同上；含 API 2.2.3 水冷机型</td></tr>
+          <tr><td>阿瓦隆 Avalon</td><td><span class="yes">完整群控</span></td><td>同上</td></tr>
+          <tr><td>茉莉 Jasminer / 金贝 Goldshell / iPollo / 冰河 IceRiver / Bitdeer SEALMINER</td><td><span class="mid">只读接入</span></td><td>只读遥测与只读刷新；不做控制类写入</td></tr>
+          <tr><td>Auradine Teraflux</td><td><span class="mid">只读接入</span></td><td>只读品牌，如实标注能力边界</td></tr>
+          <tr><td>通用 4028</td><td><span class="mid">只读接入</span></td><td>通用协议矿机只读接入</td></tr>
+          <tr><td>GPU 矿机（SRBMiner-MULTI / XMRig Windows GPU Agent）</td><td><span class="no">规划中，未上线</span></td><td>尚未实施，不在 2.1.11 能力与当前权益内</td></tr>
+          <tr><td>HiveOS</td><td><span class="no">不接入</span></td><td>不在接入范围</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section id="features">
+  <div class="wrap">
+    <span class="kicker">定位与核心卖点</span>
+    <h2>加密隧道 + 矿机群控二合一的自建矿场运维系统</h2>
+    <p class="lead">防固件抽水、跨品牌统管、数据自持、一键升级。不是云端 SaaS：服务端跑在你自己的 VPS，客户端部署在矿场站点。</p>
+    <div class="feat-grid">
+
+      <div class="feat">
+        <h3><span class="ic">⟂</span>双端加密隧道</h3>
+        <div class="tagline">客户端 ↔ 自建 VPS 加密；抗 DPI，异常只重建单条连接。</div>
+        <ul>
+          <li>ATTP-TLS / ATTP-Z + Mux 多路复用，抗 DPI</li>
+          <li>单节点上百台矿机仅 4 条加密长连接；异常只重建单条物理连接</li>
+          <li>准确口径：客户端 ↔ 自建 VPS 加密；VPS → 矿池按矿池协议转发</li>
+        </ul>
+        <p class="fine">不做「匿名 / 绕过监管」类方案；不宣称矿机到矿池全程加密。</p>
+      </div>
+
+      <div class="feat">
+        <h3><span class="ic">◈</span>固件抽水后门护盾</h3>
+        <div class="tagline">固件偷切未知后门钱包？按同连接 / 真实 IP 自动返还到你的钱包。</div>
+        <ul>
+          <li>合法钱包白名单放行，并记忆矿机真实 IP 归属</li>
+          <li>固件偷切未知后门钱包时，按同连接 / 真实 IP 自动返还客户自己的钱包</li>
+          <li>共享 NAT / 冷启动回退兜底钱包；无需刷回原厂固件</li>
+        </ul>
+        <p class="fine">它是针对固件偷切钱包的返还机制，不是杀毒 / 木马拦截，也不承诺 100% 发现或追回。AeroTunnel 自身收费：1.x 收 0.2% 加密隧道开发费；2.x 收固定授权费（见价格）。</p>
+      </div>
+
+      <div class="feat">
+        <h3><span class="ic">▦</span>多品牌矿机群控</h3>
+        <div class="tagline">蚂蚁、神马、阿瓦隆完整控制；多品牌只读接入。</div>
+        <ul>
+          <li>完整群控：蚂蚁、神马（含 API 2.2.3 水冷）、阿瓦隆</li>
+          <li>只读接入：茉莉 Jasminer、金贝 Goldshell、iPollo、冰河 IceRiver、Bitdeer SEALMINER、Auradine Teraflux（只读）、通用 4028</li>
+          <li>扫描、批量改池、批量改网络（静态 / DHCP）、点灯、功耗模式、重启、机位标签</li>
+          <li>本地免密进后台、故障提示、诊断包</li>
+        </ul>
+        <p class="fine">只读品牌按能力矩阵提供只读能力；远程网络 / IP 修改默认关闭，需双端开启；不开放固件写入与自动排程。</p>
+      </div>
+
+      <div class="feat">
+        <h3><span class="ic">7M</span>低资源占用</h3>
+        <div class="tagline">纯 Go 单文件，矿场侧一台常开主机就能跑。</div>
+        <ul>
+          <li>纯 Go 标准库，零外部依赖，约 7 MB 单文件</li>
+          <li>Windows 原生托盘 / Linux / ARM64 / ARMv7 OpenWrt</li>
+          <li>5000+ 矿机并发，内存 50 MB 级</li>
+        </ul>
+      </div>
+
+      <div class="feat">
+        <h3><span class="ic">VPS</span>自建部署，数据与密钥自持</h3>
+        <div class="tagline">服务端在你自己的 VPS，客户端在矿场站点。</div>
+        <ul>
+          <li>服务端部署在自己 VPS；客户端支持 Windows / Linux / OpenWrt</li>
+          <li>一行命令安装，systemd / 计划任务 / 开机自启</li>
+          <li>数据与密钥自持；支持 TLS / ACME、TOTP 2FA</li>
+        </ul>
+        <p class="fine">我们不运营云端后台：配置、密钥、台账都在客户手里。</p>
+      </div>
+
+      <div class="feat">
+        <h3><span class="ic">↻</span>一键更新</h3>
+        <div class="tagline">后台 / 客户端更新弹窗「立即自动更新」。</div>
+        <ul>
+          <li>下载 + SHA-256 校验 + 备份旧程序 + 自动重启</li>
+          <li>不改动 data/，失败日志可见</li>
+          <li>支持回滚与一行命令升级</li>
+        </ul>
+      </div>
+
+    </div>
+    <div class="note">一句话：一个后台，管好所有矿场与矿机——算力不丢、矿机好管、数据自持。</div>
+  </div>
+</section>
+
+<!-- DEMO -->
+<section id="demo">
+  <div class="wrap">
+    <span class="kicker">演示动线</span>
+    <h2>5 步演示：一个后台怎么把任务下发到站点</h2>
+    <p class="lead">演示只用脱敏数据或本地 mock，不展示真实 IP、矿工名、密钥或后台地址，不演示高风险网络修改操作。</p>
+    <div class="steps" style="margin-top:22px;max-width:900px">
+      <div class="step"><div><h3>后台矿场群控</h3><p>展示多站点代理在线情况与脱敏库存聚合：全部站点、全部品牌矿机一屏纳管。</p></div></div>
+      <div class="step"><div><h3>选站点，筛异常</h3><p>按站点筛出离线、零算力、高温矿机，先处理最影响算力的那一批。</p></div></div>
+      <div class="step"><div><h3>勾选矿机，下发任务</h3><p>只读刷新、点灯 / 熄灯、重启、功耗模式、机位标签、按模板改池，从后台直接下发。</p></div></div>
+      <div class="step"><div><h3>任务中心看逐台结果</h3><p>每台成功 / 失败原因一目了然，预检、幂等创建与操作审计留痕。</p></div></div>
+      <div class="step"><div><h3>导出 CSV / 下载诊断包</h3><p>库存 CSV 导出、站点本机诊断包下载，交接和排查都有据可查。</p></div></div>
+    </div>
+    <div class="cta-row" style="margin-top:22px">
+      <a class="btn btn-primary" href="#book">预约 20 分钟远程演示 →</a>
+      <a class="btn btn-ghost" href="#pricing">先看价格</a>
+    </div>
+
+    <h3 class="subhead">60 秒看懂：从 5 个远程桌面到一个后台</h3>
+    <p class="small" style="margin:4px 0 0">页面宣传片 / 短视频分镜（脱敏 mock 数据；不展示真实 IP、矿工名、密钥、后台地址；不展示高风险网络修改操作）。</p>
+    <div class="reel">
+      <div class="reel-item"><span class="t">0–5s</span><p><b>5 个远程桌面窗口弹出</b>「管 5 个矿场，你还在开 5 个远程桌面吗？」</p></div>
+      <div class="reel-item"><span class="t">5–12s</span><p><b>逐个窗口打开厂商群控</b>「改一次矿池要开好几个工具」</p></div>
+      <div class="reel-item"><span class="t">12–20s</span><p><b>半夜告警，人不在现场</b>手机响了，只能等天亮再处理？</p></div>
+      <div class="reel-item"><span class="t">20–28s</span><p><b>切到 AeroTunnel 2.x 后台</b>多站点库存总览 ·「2.1.11 已上线」</p></div>
+      <div class="reel-item"><span class="t">28–42s</span><p><b>选站点 → 筛异常 → 下发任务</b>进度条推进，任务直接到站点</p></div>
+      <div class="reel-item"><span class="t">42–50s</span><p><b>任务中心逐台结果 + 审计 + CSV</b>「以前开 5 个窗口做的事，现在一个后台搞定」</p></div>
+      <div class="reel-item"><span class="t">50–60s</span><p><b>AeroTunnel · 一个后台，全搞定</b>2.x Pro $99/站/月起 · 30 天免费试用 · QQ 3440413</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- AUDIT -->
+<section id="audit">
+  <div class="wrap">
+    <span class="kicker">先体检，再上系统</span>
+    <h2>矿场收益体检：48 小时查清差额在哪</h2>
+    <p class="lead">不放心直接上系统？先花 $199 做一次可核对的体检：预期产出 vs 矿池实收的差额在哪、钱包 / 矿池 / 固件配置有没有异常、下一步怎么修。远程交付，不索要私钥；体检费 100% 抵扣上线陪跑。</p>
+    <div class="grid g4" style="margin-top:24px">
       <div class="card"><span class="num">01</span><h3>收益对账</h3><p>用矿池结算数据与矿机端数据，算「理论应得 vs 实际到账」，定位差额（口径不同会分开列）。</p></div>
       <div class="card"><span class="num">02</span><h3>配置与钱包核对</h3><p>矿工名与 IP 后缀一致性、主备矿池、钱包白名单与异常地址线索、分账规则回读。</p></div>
       <div class="card"><span class="num">03</span><h3>固件与异常线索</h3><p>固件来源与版本、异常重启 / 算力骤降、可疑配置命中；只给证据与概率，不吓唬。</p></div>
       <div class="card"><span class="num">04</span><h3>修复清单 + 解读</h3><p>先止血 vs 长期项，怎么并行、怎么回退；附 30 分钟线上解读，策略由你定。</p></div>
     </div>
-    <div class="note">也可以先做免费自查：<a href="checklist.html">《混合品牌矿场 12 项自查清单》</a> · <a href="calc.html">收益对账快速计算器</a>。</div>
-  </div>
-</section>
-
-<!-- PRODUCT -->
-<section id="product">
-  <div class="wrap">
-    <span class="kicker">AeroTunnel 软件</span>
-    <h2>一套软件，管住混合品牌矿场</h2>
-    <p class="lead" style="margin-bottom:24px">一个约 7 MB 的单文件，替代「中转代理 + 三套品牌群控 + 一个对账 Excel」。先体检，再决定要不要上系统。</p>
-    <div class="grid g3">
-      <div class="card"><span class="num">01</span><h3>多品牌群控，一个表格全管</h3><p>蚂蚁 / 神马 / 阿瓦隆完整控制，水冷机与通用 4028 只读遥测；批量改池、改网络、重启、点灯。</p></div>
-      <div class="card"><span class="num">02</span><h3>加密中转，不怕裸奔</h3><p>本地端口 → 双端加密隧道 → 上游矿池；多路复用自愈、主备上游容灾，延迟与算力同屏可见。</p></div>
-      <div class="card"><span class="num">03</span><h3>分账账本，代管客户问得住</h3><p>多钱包按比例、时间片精确执行，跨周期累计信用，可导出对账。</p></div>
-      <div class="card"><span class="num">04</span><h3>抽水护盾，未知钱包自动返还</h3><p>合法钱包白名单 + 多钱包热替换；命中未知钱包按证据返还到原钱包（不承诺 100%）。</p></div>
-      <div class="card"><span class="num">05</span><h3>自托管，数据在自己手里</h3><p>纯 Go 标准库、零第三方依赖、~7MB 单文件；Windows / Linux / ARM / OpenWrt 软路由。</p></div>
-      <div class="card"><span class="num">06</span><h3>先体检，再决定</h3><p>先用 $199 体检看账面问题；上线陪跑 $999/站（体检费全额抵扣）→ Pro $99–699/站/月。</p></div>
-    </div>
-    <div class="note">源码可见（AeroTunnel Source-Available License 1.0）· 数据在你自己服务器 · 不做「匿名 / 绕过监管」类方案。</div>
-  </div>
-</section>
-
-<!-- PROCESS -->
-<section id="process">
-  <div class="wrap">
-    <span class="kicker">交付流程</span>
-    <h2>从预约到拿报告，四步</h2>
-    <div class="steps" style="margin-top:22px;max-width:860px">
-      <div class="step"><div><h3>预约 20 分钟运营诊断（免费）</h3><p>聊清场地规模、品牌/固件、现状工具与最痛的问题；不匹配我们会直接说。</p></div></div>
+    <div class="steps" style="margin-top:28px;max-width:860px">
+      <div class="step"><div><h3>预约 20 分钟演示 / 运营诊断（免费）</h3><p>聊清站点数量、品牌 / 固件、现状工具与最痛的问题；不匹配我们会直接说。</p></div></div>
       <div class="step"><div><h3>发资料清单并付款</h3><p>按模板导出 / 截图（脱敏即可）；<strong>永远不要发私钥、助记词、矿池或后台密码</strong>。</p></div></div>
       <div class="step"><div><h3>48 小时出报告</h3><p>中文报告（可附英文摘要）；结论先行，证据、计算口径、限制与待核实项分开写。</p></div></div>
-      <div class="step"><div><h3>30 分钟解读 + 下一步</h3><p>一起过一遍结果；你可以选自己修，或让我们用 AeroTunnel 做上线陪跑。</p></div></div>
+      <div class="step"><div><h3>30 分钟解读 + 下一步</h3><p>一起过一遍结果；你可以选自己修，或让我们用 AeroTunnel 2.x 做上线陪跑（体检费 100% 抵扣）。</p></div></div>
     </div>
+    <div class="note">也可以先做免费自查：<a href="checklist.html">《混合品牌矿场 12 项自查清单》</a>（可打印）· <a href="calc.html">收益对账快速计算器</a>（本地浏览器计算，不上传数据）。</div>
   </div>
 </section>
 
@@ -127,28 +324,31 @@
 <section id="pricing">
   <div class="wrap">
     <span class="kicker">价格</span>
-    <h2>先体检，再决定要不要上工具</h2>
-    <p class="lead" style="margin-bottom:26px">全部 USD 计价。USDT（TRC20）优先，也可支付宝 / 微信。成交后发付款单，不公开张贴收款码。</p>
+    <h2>先体检 / 陪跑，觉得值再上 2.x Pro</h2>
+    <p class="lead" style="margin-bottom:26px">全部 USD 计价。USDT（TRC20）优先，也可支付宝 / 微信；确认成交后发付款单，不公开张贴收款码。价格与范围为当前测试锚点，最终以双方确认单为准。</p>
     <div class="grid g3">
       <div class="card price hot">
         <span class="tag">主推 · 前 5 家体验价</span>
         <h3>矿场收益体检</h3>
         <div class="amount">$199 <small>/ 次</small> <span class="old">$299</span></div>
         <ul>
-          <li>48 小时交付完整报告</li>
-          <li>30 分钟线上解读</li>
+          <li>48 小时交付完整报告 + 30 分钟线上解读</li>
+          <li>收益对账 / 配置与钱包核对 / 固件异常线索 / 修复清单</li>
           <li>适合 50–500 台、混合品牌或代管 ≥1 个场地</li>
-          <li>不满意 7 天全额退款</li>
+          <li>不满意 7 天全额退款；不索要私钥</li>
+          <li>体检费 100% 抵扣上线陪跑</li>
         </ul>
         <div class="spacer"></div>
         <a class="btn btn-primary" href="#book">预约体检</a>
       </div>
       <div class="card price">
-        <h3>AeroTunnel 上线陪跑</h3>
+        <span class="tag">首次上线 · 主力</span>
+        <h3>AeroTunnel 2.x 上线陪跑</h3>
         <div class="amount">$999 <small>/ 站</small></div>
         <ul>
-          <li>远程部署 / 迁移 + 多品牌群控配置</li>
-          <li>Pro 首月授权 + 30 天陪跑</li>
+          <li>远程部署 / 迁移 + 2.1.11 矿场群控配置</li>
+          <li>加密隧道 + 抽水护盾 + 分账 / 规则配置</li>
+          <li>2.x Pro 首月授权 + 30 天陪跑</li>
           <li>先并行、可回退，验证通过再切换</li>
           <li>体检费 100% 抵扣</li>
         </ul>
@@ -156,32 +356,42 @@
         <a class="btn btn-ghost" href="#book">聊聊陪跑</a>
       </div>
       <div class="card price">
-        <h3>多站点 Pro 托管</h3>
-        <div class="amount">$299 <small>/ 站 / 月起</small></div>
+        <span class="tag">2.x 授权 · 免 0.2%</span>
+        <h3>AeroTunnel 2.x Pro</h3>
+        <div class="amount">$99–699 <small>/ 站 / 月</small></div>
         <ul>
-          <li>多站点、权限、分账账本、审计</li>
-          <li>月毛产出约 $36–120 万档；更大规模另议</li>
-          <li>基础加密中转 0.2% 起（试点口径以确认单为准）</li>
-          <li>优先支持与上线陪跑</li>
+          <li>$99 / $299 / $699 三档，按单站月毛产出 $12–36 万 / $36–120 万 / ≥$120 万（USD）分档</li>
+          <li>含 2.x 多站点矿场群控授权：代理管理、受控任务、逐台结果与审计</li>
+          <li>2.x 付费版免 0.2% 加密隧道开发费</li>
+          <li>买断 = 3 倍年费（含 1 年更新；之后维护 20% / 年可选）</li>
+          <li>30 天全功能免费试用（限 2 站点 / 50 台）；企业版 / OEM 白标另议</li>
         </ul>
         <div class="spacer"></div>
-        <a class="btn btn-ghost" href="#book">索取试点方案</a>
+        <a class="btn btn-ghost" href="#book">预约演示 / 领试用</a>
       </div>
     </div>
-    <p class="small" style="margin-top:16px">价格与范围为当前测试锚点，最终以双方确认的报价单 / 确认单为准。</p>
-  </div>
-</section>
 
-<!-- WHY -->
-<section id="why">
-  <div class="wrap">
-    <span class="kicker">为什么是我们</span>
-    <h2>一线矿场运维者 + 自研工具</h2>
-    <div class="grid g3" style="margin-top:22px">
-      <div class="card"><h3>不是纯咨询</h3><p>AeroTunnel 作者团队：纯 Go、零第三方依赖、单文件自托管；报告里发现的问题，能用同一套工具落地。</p></div>
-      <div class="card"><h3>工具 + 服务闭环</h3><p>加密中转、多品牌矿机群控、分账账本、固件抽水护盾——从诊断到修复不换人。</p></div>
-      <div class="card"><h3>只讲证据</h3><p>没有同条件实测，不发布"比某竞品更好"的结论；不承诺"100% 发现抽水"，只给证据、概率与限制。</p></div>
+    <div class="strip">
+      <div><b>1.x 本地版</b><span>0 元软件费 + 0.2% 加密隧道开发费；本地局域网群控 + 双端加密隧道，不含 2.x 远程群控授权。</span></div>
+      <div><b>2.x 付费版</b><span>固定授权费，免 0.2% 加密隧道开发费；远程矿场群控是 2.x 的授权能力。</span></div>
+      <div><b>30 天免费试用</b><span>2.x 全功能免费 30 天，限 2 站点 / 50 台；先用脱敏数据或本地 mock 演示。</span></div>
+      <div><b>企业版 / OEM</b><span>多站点、大规模、白标 / OEM、定制开发另议；买断 3 倍年费，含 1 年更新。</span></div>
     </div>
+
+    <h3 class="subhead" id="math">算账：固定授权费 vs 0.2% 隧道开发费</h3>
+    <p class="lead" style="margin-bottom:0">2.x 付费版把 0.2% 换成固定授权费，还多一套远程矿场群控。按单站月毛产出处于各档位下限、全部产出经加密隧道简化估算：</p>
+    <div class="tblwrap">
+      <table class="cmp math">
+        <thead><tr><th>单站月毛产出（USD）</th><th>0.2% 隧道开发费（约）</th><th>2.x Pro 授权（免 0.2%）</th><th>差额（约）</th></tr></thead>
+        <tbody>
+          <tr><td>$12 万（一档下限）</td><td>$240 / 月</td><td>$99 / 站 / 月</td><td>省 $141 / 月</td></tr>
+          <tr><td>$36 万（二档下限）</td><td>$720 / 月</td><td>$299 / 站 / 月</td><td>省 $421 / 月</td></tr>
+          <tr><td>$120 万（三档下限）</td><td>$2,400 / 月</td><td>$699 / 站 / 月</td><td>省 $1,701 / 月</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="note">怎么选：单站点、本地群控为主、想先零授权费起步 → 1.x 本地版（0 元软件费 + 0.2%）；多站点、代管团队、需要远程群控与任务审计 → 2.x Pro（固定授权费，免 0.2%）。上表仅作算账示意，实际计费口径、档位与范围以双方确认单为准。</div>
+    <p class="small" style="margin-top:14px">价格与范围为当前测试锚点，不承诺永久条款；所有对外数字以最终确认单为准。</p>
   </div>
 </section>
 
@@ -190,15 +400,18 @@
   <div class="wrap">
     <span class="kicker">常见问题</span>
     <h2>你可能想先问清楚的事</h2>
-    <div style="margin-top:22px;max-width:900px">
-      <details open><summary>需要我先装什么软件吗？</summary><p>不需要。体检阶段只需要你按模板提供矿池账单 / 矿机列表 / 配置导出（截图也行，脱敏即可）。有 AeroTunnel 的「AI 诊断包」更好，能省一半时间；没有也能做。</p></details>
-      <details><summary>支持哪些矿机？</summary><p>工具体系：蚂蚁 / 神马 / 阿瓦隆完整群控，茉莉、金贝、iPollo、冰河、Bitdeer、Auradine 与通用 4028 只读遥测；GPU 矿机在扩展中。体检以你实际提供的数据为准，能力边界会在报告里写清。</p></details>
-      <details><summary>要交私钥或后台密码吗？</summary><p>不要，永远不要。只需要矿工名 / 钱包尾号、账单导出、配置截图；任何要你私钥、助记词、验证码的人都是骗子。</p></details>
-      <details><summary>多久出结果？</summary><p>资料齐后 48 小时内交报告，随后约 30 分钟线上解读。加急可单独商量。</p></details>
-      <details><summary>不满意怎么办？</summary><p>报告交付后 7 天内不满意，全额退款；资料齐后 48 小时未交付同样全退。</p></details>
-      <details><summary>AeroTunnel 是开源软件吗？</summary><p>源码可见、非开源（AeroTunnel Source-Available License 1.0）：允许查看、构建与自用；商用授权与技术支持请联系我们。</p></details>
-      <details><summary>和 VIPORMiner 比怎么样？</summary><p>没有同条件实测前，我们不做"更好"的结论。我们的差异点是把混合品牌群控、对账与抽水处置放进同一套自托管系统；你可以两边都了解后自己比较。</p></details>
-      <details><summary>怎么付款？</summary><p>USD 计价。优先 <strong>USDT（TRON / TRC20）</strong>，也可支付宝 / 微信；确认成交后发付款单（含收款地址 / 收款码）。</p></details>
+    <div style="margin-top:22px;max-width:920px">
+      <details open><summary>跟品牌官方群控比，AeroTunnel 2.x 有什么不同？</summary><p>官方工具只覆盖自己品牌，通常还要到现场或远程桌面操作；AeroTunnel 是多站点、多品牌的统一入口：一个后台看全部站点库存，任务直接下发到站点，逐台回传结果并留审计。能力按矩阵呈现，只读品牌如实标注，不承诺固件刷写。</p></details>
+      <details><summary>2.1.11 现在能做什么？哪些还不在权益内？</summary><p>已上线：多站点代理管理与脱敏库存聚合；只读刷新、点灯 / 熄灯、功耗模式、重启、机位标签、按站点本地矿池模板 / 自定义参数批量改池、无目标网段扫描、站点本机诊断包、库存 CSV 导出；任务预检、幂等创建、逐台结果、失败原因与操作审计。还不在当前版本 / 权益内：GPU 群控（SRBMiner-MULTI / XMRig Windows GPU Agent）仅在规划中、尚未上线；HiveOS 不接入；不开放固件写入与自动排程。</p></details>
+      <details><summary>支持哪些矿机？</summary><p>蚂蚁、神马（含 API 2.2.3 水冷）、阿瓦隆完整群控；茉莉 Jasminer、金贝 Goldshell、iPollo、冰河 IceRiver、Bitdeer SEALMINER、Auradine Teraflux（只读）、通用 4028 只读接入。只读品牌不承诺控制类写入；具体机型 / 固件支持以实际能力矩阵与演示为准。</p></details>
+      <details><summary>远程操作安全吗？会不会被乱改？</summary><p>双端签名鉴权；网络 / IP 高风险配置默认关闭，需双端开启，并在维护窗口内执行、全程留审计；任务有预检与幂等创建，逐台结果与失败原因可查；不开放固件写入与自动排程。站点需部署 AeroTunnel 客户端 / 控制代理，远程任务依赖站点在线。</p></details>
+      <details><summary>数据放在哪？要交私钥或后台密码吗？</summary><p>自建部署：服务端跑在你自己的 VPS，配置、密钥、台账都在客户手里；客户端部署在站点（Windows / Linux / OpenWrt），直连矿机局域网；我们不运营云端后台。永远不要发私钥、助记词、矿池或后台密码；任何要你私钥、助记词、验证码的人都是骗子。</p></details>
+      <details><summary>固件抽水护盾真能返还吗？AeroTunnel 自己收费吗？</summary><p>机制是：合法钱包白名单放行并记忆矿机真实 IP 归属；固件偷切未知后门钱包时，优先按同连接 / 真实 IP 自动返还客户自己的钱包；共享 NAT / 冷启动回退兜底钱包；无需刷回原厂固件。它是针对固件偷切钱包的返还机制，不是杀毒 / 木马拦截，也不承诺 100% 发现或追回。AeroTunnel 自身不是零费用：1.x 收 0.2% 加密隧道开发费；2.x 收固定软件授权费（见价格）。</p></details>
+      <details><summary>矿机到矿池全程都是加密的吗？</summary><p>准确口径：客户端 ↔ 自建 VPS 之间用 ATTP-TLS / ATTP-Z（+ Mux，抗 DPI）加密；VPS → 矿池按矿池协议转发。单节点上百台矿机仅需 4 条加密长连接；异常只重建单条物理连接。不做「匿名 / 绕过监管」类方案。</p></details>
+      <details><summary>2.x 怎么收费？和 1.x 有什么区别？</summary><p>1.x 本地版：0 元软件费 + 0.2% 加密隧道开发费，适合单站点本地群控 + 加密隧道。2.x Pro：$99 / $299 / $699 每站每月（按单站月毛产出 $12–36 万 / $36–120 万 / ≥$120 万 USD 分档），含多站点远程矿场群控，2.x 付费版免 0.2% 加密隧道开发费；买断 3 倍年费（含 1 年更新，之后维护 20% / 年可选）；企业版 / OEM 白标另议；30 天全功能免费试用（限 2 站点 / 50 台）。另有矿场收益体检 $199（前 5 家，正价 $299）与上线陪跑 $999/站（含 Pro 首月 + 30 天陪跑，体检费 100% 抵扣）。全部 USD 计价。</p></details>
+      <details><summary>可以先试用吗？体检多久出结果？不满意怎么办？</summary><p>2.x 提供 30 天全功能免费试用（限 2 站点 / 50 台）；演示与 POC 使用脱敏数据或本地 mock，可先只读验证再决定是否付费。体检资料齐后 48 小时内交报告，随后约 30 分钟线上解读；报告交付后 7 天内不满意全额退款，资料齐后 48 小时未交付同样全退。</p></details>
+      <details><summary>怎么付款？AeroTunnel 是开源软件吗？</summary><p>USD 计价，优先 USDT（TRC20），也可支付宝 / 微信；确认成交后发付款单（含收款地址 / 收款码），不公开张贴收款码。源码可见、非开源（AeroTunnel Source-Available License 1.0）：允许查看、构建与自用；商用授权与技术支持请联系我们。</p></details>
+      <details><summary>和 VIPORMiner 比怎么样？</summary><p>没有同条件实测前，我们不做「更好」的结论。我们的差异点是把加密隧道、多品牌群控、抽水护盾与对账放进同一套自托管系统；你可以两边都了解后自己比较。</p></details>
     </div>
   </div>
 </section>
@@ -206,21 +419,30 @@
 <!-- BOUNDARY -->
 <section id="boundary">
   <div class="wrap">
-    <span class="kicker">边界与红线</span>
+    <span class="kicker">功能边界与红线</span>
     <h2>我们做什么，不做什么</h2>
     <div class="grid g2" style="margin-top:20px">
-      <div class="card"><h3>我们会做的</h3><p>基于你授权的数据做对账与配置核对；给证据、概率、限制和修复选项；数据默认 30 天后删除原件。</p></div>
-      <div class="card"><h3>我们不会做的</h3><p>不索要私钥 / 助记词 / 后台密码；不做"匿名 / 绕过监管 / 不可检测"方案；不承诺"100% 发现抽水、100% 追回"。</p></div>
+      <div class="card">
+        <span class="num">已上线 · 2.1.11</span>
+        <h3>可以写进方案的能力</h3>
+        <p>多站点代理管理与脱敏库存聚合；只读刷新、点灯 / 熄灯、功耗模式、重启、机位标签、按站点本地矿池模板 / 自定义参数批量改池、无目标网段扫描、站点本机诊断包、库存 CSV 导出；任务预检、幂等创建、逐台结果、失败原因与操作审计；加密隧道、固件抽水护盾、自建部署与一键更新。</p>
+      </div>
+      <div class="card">
+        <span class="num">边界 · 不在当前版本 / 权益内</span>
+        <h3>这些我们不承诺</h3>
+        <p>GPU 群控（SRBMiner-MULTI / XMRig Windows GPU Agent）仅规划中、尚未上线；HiveOS 不接入；不开放固件写入与自动排程；固件抽水护盾不是杀毒 / 木马拦截；网络 / IP 高风险配置默认关闭，需双端开启；不承诺 100% 发现或追回；不做匿名 / 绕过监管方案；不索要私钥、助记词、矿池或后台密码。</p>
+      </div>
     </div>
+    <div class="warnbox" style="margin-top:16px">部署前提：站点需部署 AeroTunnel 客户端 / 控制代理；远程任务依赖站点在线；只读品牌按能力矩阵提供只读能力。演示与页面示意均使用脱敏数据或本地 mock；体检只使用你授权的数据，资料默认 30 天后删除原件。</div>
   </div>
 </section>
 
 <!-- BOOK -->
 <section id="book">
   <div class="wrap">
-    <span class="kicker">预约</span>
-    <h2>预约 20 分钟运营诊断（免费）</h2>
-    <p class="lead">填完点「生成预约邮件」会自动打开你的邮箱客户端；也可以直接发邮件到 <a href="mailto:yujie55555@gmail.com">yujie55555@gmail.com</a>（标题写「矿场体检」），或加 QQ：<strong>3440413</strong>。</p>
+    <span class="kicker">预约 / 免费试用</span>
+    <h2>预约 20 分钟远程演示或运营诊断</h2>
+    <p class="lead">填完点「生成预约邮件」会自动打开你的邮箱客户端；也可以直接发邮件到 <a href="mailto:yujie55555@gmail.com">yujie55555@gmail.com</a>（标题写「AeroTunnel 预约」），或加 QQ：<strong>3440413</strong>。想直接试用 2.x：可先申请 30 天全功能免费试用（限 2 站点 / 50 台）。</p>
     <div class="grid g2" style="margin-top:24px;align-items:start">
       <form class="form" id="bookForm">
         <div><label for="f-name">怎么称呼你</label><input id="f-name" placeholder="例：老张"></div>
@@ -233,14 +455,35 @@
             <option>200–500 台</option>
             <option>500 台以上 / 代管多场地</option>
             <option>月毛产出 $12 万以上</option>
+            <option>还不确定，先聊聊</option>
           </select>
         </div>
-        <div><label for="f-brand">主要品牌 / 固件</label><input id="f-brand" placeholder="例：蚂蚁+神马，原厂/改版固件"></div>
-        <div class="full"><label for="f-pain">现在最想解决的问题</label><textarea id="f-pain" placeholder="例：近两周算力没掉，但 F2Pool 到账比预期少 6%，怀疑固件或配置有问题"></textarea></div>
+        <div><label for="f-sites">站点数量</label>
+          <select id="f-sites">
+            <option value="">请选择</option>
+            <option>1 个站点</option>
+            <option>2–3 个站点</option>
+            <option>4–10 个站点</option>
+            <option>10 个以上站点</option>
+          </select>
+        </div>
+        <div><label for="f-topic">最想先了解</label>
+          <select id="f-topic">
+            <option value="">请选择</option>
+            <option>2.x 矿场群控演示</option>
+            <option>30 天免费试用</option>
+            <option>矿场收益体检</option>
+            <option>上线陪跑</option>
+            <option>企业版 / OEM 合作</option>
+            <option>其他</option>
+          </select>
+        </div>
+        <div><label for="f-brand">主要品牌 / 固件</label><input id="f-brand" placeholder="例：蚂蚁+神马+阿瓦隆，原厂/改版固件"></div>
+        <div class="full"><label for="f-pain">现在最想解决的问题</label><textarea id="f-pain" placeholder="例：5 个矿场、多品牌混跑，想看看 2.1.11 怎么在一个后台批量改池 / 重启；或者：近两周到账比预期少 6%，想先做体检"></textarea></div>
         <div class="full" style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">
           <button type="submit" class="btn btn-primary">生成预约邮件 →</button>
           <button type="button" class="btn btn-ghost" id="copyBtn">复制预约内容</button>
-          <span class="small" id="formMsg"></span>
+          <span class="small" id="formMsg" aria-live="polite"></span>
         </div>
         <p class="small full" style="margin:0">本页面不收集、不上传任何数据；表单只在你的浏览器里拼好一封邮件。请勿填写私钥、助记词、密码或完整钱包地址。</p>
       </form>
@@ -249,6 +492,11 @@
         <p style="margin-bottom:6px">邮箱：<a href="mailto:yujie55555@gmail.com">yujie55555@gmail.com</a></p>
         <p style="margin-bottom:6px">QQ：<strong>3440413</strong></p>
         <p style="margin-bottom:6px">GitHub：<a href="https://github.com/jet55555" rel="noopener">@jet55555</a> · <a href="https://github.com/jet55555/AeroTunnel" rel="noopener">AeroTunnel 仓库</a></p>
+        <ul class="clean">
+          <li>2.x 演示：20 分钟远程演示，看多站点群控与任务中心（脱敏 mock）</li>
+          <li>30 天全功能免费试用：限 2 站点 / 50 台</li>
+          <li>体检：资料齐 48 小时出报告；7 天不满意全额退款</li>
+        </ul>
         <div class="note" style="margin-top:14px">防骗提示：我们不会主动私聊催你付款，不会索要私钥 / 助记词 / 验证码，不会要求远程控制你的电脑来"看钱包"。付款前请核对收款地址首尾字符。</div>
       </div>
     </div>
@@ -258,9 +506,12 @@
 </main>
 
 <footer>
-  <div class="wrap frow">
-    <div>© 2026 AeroTunnel 矿场体检 · AeroTunnel Mining Audit</div>
-    <div>免费自查：<a href="checklist.html">12 项自查清单</a> · <a href="calc.html">收益对账计算器</a> · <a href="https://github.com/jet55555" rel="noopener">GitHub</a></div>
+  <div class="wrap">
+    <div class="frow">
+      <div>© 2026 AeroTunnel 矿场运维 · AeroTunnel Mining Ops</div>
+      <div>免费自查：<a href="checklist.html">12 项自查清单</a> · <a href="calc.html">收益对账计算器</a> · <a href="https://github.com/jet55555" rel="noopener">GitHub</a></div>
+    </div>
+    <p class="small" style="margin:14px 0 0;max-width:980px">功能边界：站点需部署 AeroTunnel 客户端 / 控制代理；只读品牌按能力矩阵；远程任务依赖站点在线；GPU 群控（规划中，未上线）、固件写入、自动排程不在当前版本与权益内；HiveOS 不接入。页面中的界面与数据均为脱敏 mock 示意，不构成收益承诺。</p>
   </div>
 </footer>
 
@@ -268,23 +519,26 @@
 (function(){
   var form = document.getElementById('bookForm');
   var msg = document.getElementById('formMsg');
+  function val(id){ var e = document.getElementById(id); return (e && e.value || '').trim(); }
   function buildText(){
-    var v = function(id){ var e = document.getElementById(id); return (e && e.value || '').trim(); };
     return [
-      '称呼：' + (v('f-name') || '（未填）'),
-      '联系方式：' + (v('f-contact') || '（未填）'),
-      '规模档位：' + (v('f-scale') || '（未填）'),
-      '主要品牌/固件：' + (v('f-brand') || '（未填）'),
-      '最想解决的问题：' + (v('f-pain') || '（未填）'),
+      '称呼：' + (val('f-name') || '（未填）'),
+      '联系方式：' + (val('f-contact') || '（未填）'),
+      '站点数量：' + (val('f-sites') || '（未填）'),
+      '规模档位：' + (val('f-scale') || '（未填）'),
+      '最想先了解：' + (val('f-topic') || '（未填）'),
+      '主要品牌/固件：' + (val('f-brand') || '（未填）'),
+      '最想解决的问题：' + (val('f-pain') || '（未填）'),
       '',
-      '来源：AeroTunnel 矿场体检落地页'
+      '来源：AeroTunnel 2.x 推广落地页（一个后台，管好所有矿场与矿机）'
     ].join('\n');
   }
   if (form) {
     form.addEventListener('submit', function(ev){
       ev.preventDefault();
+      var topic = val('f-topic') || '演示 / 诊断';
+      var subject = encodeURIComponent('AeroTunnel 预约 · ' + topic);
       var body = encodeURIComponent(buildText());
-      var subject = encodeURIComponent('矿场体检预约');
       window.location.href = 'mailto:yujie55555@gmail.com?subject=' + subject + '&body=' + body;
       msg.textContent = '已打开邮箱；没反应就点「复制预约内容」发邮件或 QQ 3440413';
     });
@@ -293,12 +547,18 @@
   if (copyBtn) {
     copyBtn.addEventListener('click', function(){
       var t = buildText();
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(t).then(function(){ msg.textContent = '已复制，粘贴到邮件 / QQ / 微信发给我们即可'; });
-      } else {
-        var ta = document.createElement('textarea'); ta.value = t; document.body.appendChild(ta); ta.select();
-        try { document.execCommand('copy'); msg.textContent = '已复制'; } catch(e){ msg.textContent = '复制失败，请手动选择'; }
+      var done = function(){ msg.textContent = '已复制，粘贴到邮件 / QQ / 微信发给我们即可'; };
+      var fallback = function(){
+        var ta = document.createElement('textarea');
+        ta.value = t; ta.style.position = 'fixed'; ta.style.opacity = '0';
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); done(); } catch(e){ msg.textContent = '复制失败，请手动选择'; }
         document.body.removeChild(ta);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(t).then(done, fallback);
+      } else {
+        fallback();
       }
     });
   }

@@ -106,6 +106,8 @@ header{position:sticky;top:0;z-index:50;background:rgba(6,12,23,.84);backdrop-fi
 .mod ul{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:8px;font-size:14.2px;color:var(--muted)}
 .mod ul li{padding-left:18px;position:relative}
 .mod ul li::before{content:"▸";position:absolute;left:0;color:var(--accent)}
+.mod .mtext{color:var(--muted);font-size:14.6px;margin:8px 0 0}
+.mod .bound{margin-top:12px;padding-top:10px;border-top:1px dashed var(--line);font-size:12.5px;color:var(--dim);line-height:1.6}
 
 /* gallery */
 .gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:24px}

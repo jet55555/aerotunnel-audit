@@ -3,27 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AeroTunnel — 一套软件，管住混合品牌矿场</title>
-<meta name="description" content="AeroTunnel：自托管矿场运维系统。加密中转 + 多品牌矿机群控 + 多钱包分账 + 固件抽水护盾，纯 Go 单文件约 7MB，零第三方依赖。">
-<meta property="og:title" content="AeroTunnel — 一套软件，管住混合品牌矿场">
-<meta property="og:description" content="加密中转 + 多品牌群控 + 多钱包分账 + 固件抽水护盾。自托管单文件，数据在你自己的服务器。">
+<title>AeroTunnel Mining｜混合品牌矿场运营控制台</title>
+<meta name="description" content="AeroTunnel Mining 面向混合品牌矿场与代管团队，把加密中转、矿机群控、分账记录与收益异常处置放在一套自托管系统里。先预约 20 分钟运营诊断。">
+<meta property="og:title" content="AeroTunnel Mining｜混合品牌矿场运营控制台">
+<meta property="og:description" content="一套控制台，管好混合品牌矿场。加密中转、跨品牌矿机群控、多钱包分账与收益异常处置，一套自托管系统。">
 <meta property="og:type" content="website">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<div class="ribbon">预览版 v2 · 内容重构稿（以产品为中心）· 2026-12-31</div>
+<div class="ribbon">预览稿 v2.1 · 依据《ai-studio-kit 软件推广资料包》改写 · 2026-12-31</div>
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="#top"><span class="logo">A</span> AeroTunnel <small>MINING OPS</small></a>
+    <a class="brand" href="#top"><span class="logo">A</span> AeroTunnel Mining <small>MINING OPS</small></a>
     <nav class="links">
-      <a href="#pain">行业痛点</a>
-      <a href="#features">产品功能</a>
-      <a href="#shots">界面</a>
-      <a href="#compare">对比</a>
-      <a href="#pricing">价格</a>
-      <a class="btn btn-primary btn-sm" href="#contact">预约演示</a>
+      <a href="#features">产品能力</a>
+      <a href="#fit">适用场景</a>
+      <a href="#pricing">计费与试点</a>
+      <a href="#security">安全与数据</a>
+      <a href="#faq">常见问题</a>
+      <a class="btn btn-primary btn-sm" href="#contact">预约运营诊断</a>
     </nav>
   </div>
 </header>
@@ -34,293 +34,260 @@
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <span class="badge"><i></i> 自托管矿场运维系统 · 混合品牌 · 多站点</span>
-      <h1>一套软件，<br><em>管住混合品牌矿场</em></h1>
-      <p class="lead">加密中转、多品牌矿机群控、多钱包分账、固件抽水护盾——装进一个约 7MB 的单文件。纯 Go、零第三方依赖，数据在你自己服务器。</p>
+      <span class="badge"><i></i> 面向混合品牌矿场与代管团队 · 自托管运营控制台</span>
+      <h1>一套控制台，<br><em>管好混合品牌矿场</em></h1>
+      <p class="lead">AeroTunnel Mining 把加密中转、跨品牌矿机群控、多钱包分账与收益异常处置放进一套自托管系统。</p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="#contact">预约 20 分钟演示 →</a>
-        <a class="btn btn-ghost" href="#shots">看实际界面</a>
+        <a class="btn btn-primary" href="#contact">预约 20 分钟运营诊断 →</a>
+        <a class="btn btn-ghost" href="#pricing">先看计费与试点</a>
       </div>
       <ul class="ticks">
-        <li>纯 Go · 零第三方依赖</li>
-        <li>单文件 ~7MB</li>
-        <li>Windows / Linux / OpenWrt</li>
-        <li>自托管</li>
-        <li>基础中转 0.2% 起</li>
+        <li>基础中转 0.2% 锚点（口径以最终方案为准）</li>
+        <li>基础群控不按矿机数单独授权（以最终条款为准）</li>
+        <li>自托管部署</li>
+        <li>先小范围并行试点</li>
       </ul>
     </div>
     <div class="hero-shot">
       <div class="shot">
-        <div class="bar"><i></i><i></i><i></i><span>client · 全品牌矿机群控（脱敏演示数据）</span></div>
-        <img src="img/client-fleet-dark.png" alt="AeroTunnel 客户端：全品牌矿机群控界面" width="1680" height="1000">
-        <div class="cap">一个表格，纳管 蚂蚁 / 神马 / 阿瓦隆 / 水冷 / 通用 4028</div>
+        <div class="bar"><i></i><i></i><i></i><span>测试环境 · 全品牌矿机群控（脱敏演示数据）</span></div>
+        <img src="img/client-fleet-dark.png" alt="AeroTunnel Mining 测试环境：全品牌矿机群控界面" width="1680" height="1000">
+        <div class="cap">在一个本地控制台查看、分组、管理多个品牌的矿机</div>
       </div>
-      <span class="float">6 品牌 · 1 个控制台</span>
+      <span class="float">测试环境 · 脱敏演示</span>
     </div>
   </div>
 </section>
 
 <!-- PAIN -->
-<section id="pain">
+<section id="problems">
   <div class="wrap">
-    <span class="kicker">行业痛点</span>
-    <h2>矿场做大了，麻烦也跟着来了</h2>
-    <p class="lead" style="margin-bottom:24px">下面这几件事，只要跑过混合品牌矿场，大概率都遇到过。</p>
-    <div class="grid g6">
-      <div class="card"><span class="num">01 / 工具割裂</span><h3>多品牌 = 多套后台</h3><p>蚂蚁一套、神马一套、阿瓦隆一套，再来水冷和通用 4028。改一次矿池，要在几个后台之间逐台点。</p></div>
-      <div class="card"><span class="num">02 / 链路裸奔</span><h3>中转不稳，还看不清</h3><p>矿机明文直连矿池，容易被 DPI 识别、限速；手工搭的代理一断，整池掉线，延迟 / 拒绝率没处看。</p></div>
-      <div class="card"><span class="num">03 / 账算不清</span><h3>到账少一截，说不清在哪</h3><p>矿池口径、矿机算力、钱包到账三本账；多钱包分账靠 Excel，代管客户问一句「这周怎么少了」就露怯。</p></div>
-      <div class="card"><span class="num">04 / 固件疑云</span><h3>改版固件，心里没底</h3><p>超频 / 改版固件可能暗藏抽水钱包，等发现已经跑了几个月；刷回原厂要停机，不刷又不敢。</p></div>
-      <div class="card"><span class="num">05 / 人肉运维</span><h3>故障靠通知，处理靠跑现场</h3><p>矿场偏远、夜班人少；高温、掉板、零算力往往是客户先发现。停机的每一小时都在亏钱。</p></div>
-      <div class="card"><span class="num">06 / 权限混乱</span><h3>共用密码，出事没痕迹</h3><p>后台密码多人共用、没有 2FA；离职的人还能进；谁改了什么配置，没有日志可查。</p></div>
+    <span class="kicker">现场问题</span>
+    <h2>矿场越混，越容易在“工具”上丢时间</h2>
+    <p class="lead">蚂蚁、神马、阿瓦隆分散在不同工具里；改个矿池要反复切换；重启、点灯、查状态要跑现场；月底对账，本地算力和矿池到账又很难逐项对上。</p>
+    <p class="lead" style="margin-top:8px">更麻烦的是异常：明明看到算力少了，却不知道是网络、矿机、矿池，还是收益去向出了问题。</p>
+    <div class="grid g4" style="margin-top:24px">
+      <div class="card"><span class="num">工具</span><h3>三套界面来回切</h3><p>不同品牌的矿机分散在不同工具里，批量操作无从谈起，新人上手就要记几套后台。</p></div>
+      <div class="card"><span class="num">现场</span><h3>改个配置要跑现场</h3><p>重启、点灯、改网络、查状态，都要到现场或逐个后台点——夜班和偏远场地最吃亏。</p></div>
+      <div class="card"><span class="num">账本</span><h3>月底对账对不上</h3><p>本地算力、矿池到账、多钱包分账，三本账各说各话，代管客户一句「这周怎么少了」就答不上来。</p></div>
+      <div class="card"><span class="num">异常</span><h3>算力少了说不清在哪</h3><p>是网络、矿机、矿池，还是收益去向？没有统一的记录和线索，只能靠猜。</p></div>
     </div>
+    <p class="small" style="margin-top:14px">以上来自访谈与经验假设，不是统计结论。如果你也遇到这些情况，欢迎带着现场问题来聊 20 分钟。</p>
   </div>
 </section>
 
-<!-- OVERVIEW -->
-<section id="overview">
+<!-- INTRO + HOW -->
+<section id="how">
   <div class="wrap">
-    <span class="kicker">一套系统</span>
-    <h2>看到 → 管住 → 算清 → 防住</h2>
-    <p class="lead" style="margin-bottom:22px">从矿机到矿池，四段链路放进同一个自托管系统里，不再靠几套工具 + Excel 拼。</p>
-    <div class="steps4">
-      <div class="step"><span class="k">STEP 01</span><h3>看到</h3><p>网段扫描、全品牌纳管；算力、温度、功耗、延迟、拒绝率一屏可见。</p></div>
-      <div class="step"><span class="k">STEP 02</span><h3>管住</h3><p>批量改池 / 重启 / 点灯 / 改网络 / 切功耗模式；风险操作有确认与审计。</p></div>
-      <div class="step"><span class="k">STEP 03</span><h3>算清</h3><p>多钱包分账按时间片精确执行，账本可导出；服务费与分账分开统计。</p></div>
-      <div class="step"><span class="k">STEP 04</span><h3>防住</h3><p>固件抽水护盾：白名单 + 未知钱包自动返还；异常告警留痕。</p></div>
-    </div>
+    <span class="kicker">它是什么</span>
+    <h2>不是再添一个后台，而是把日常运营收进一个地方</h2>
+    <p class="lead">AeroTunnel Mining 面向同时管理多个品牌矿机的矿场和代管团队：从本地看到设备状态，到通过加密隧道连接上游矿池，再到分账记录与异常处置，尽量在一套系统里完成。</p>
 
+    <h2 style="margin-top:44px;font-size:clamp(23px,2.6vw,30px)">从矿机到矿池，一条可解释的链路</h2>
     <div class="arch" aria-label="架构示意">
-      <div class="arch-node"><b>矿机（矿场局域网）</b><span>蚂蚁 · 神马 · 阿瓦隆 · 水冷 · 茉莉 / 金贝 / iPollo / 冰河 / Bitdeer / Auradine · 通用 4028</span></div>
-      <div class="arch-arrow">局域网 · 4028 / HTTP</div>
-      <div class="arch-node accent"><b>AeroTunnel 客户端（矿场侧，单文件 ~7MB）</b><span>加密隧道 ATTP-TLS / ATTP-Z · Mux 多路复用 · 多品牌群控 · 本地控制台 · 故障线索</span></div>
-      <div class="arch-arrow">加密隧道（抗 DPI）</div>
-      <div class="arch-node"><b>AeroTunnel 服务端（你自己的 VPS · 自托管）</b><span>路由与中转 · 分账账本 · 告警 · 2FA 后台 · 多站点任务与审计 · 脱敏诊断</span></div>
-      <div class="arch-arrow">Stratum / TCP</div>
-      <div class="arch-node"><b>上游矿池</b><span>F2Pool 主流币种 · 主备上游容灾 · 合并挖矿 / 双挖</span></div>
+      <div class="arch-node"><b>矿机（矿场局域网）</b><span>多品牌矿机 / 通用 4028 设备</span></div>
+      <div class="arch-arrow">本地网络</div>
+      <div class="arch-node accent"><b>本地客户端（场端主机或软路由）</b><span>本地矿机发现、管理、流量接入</span></div>
+      <div class="arch-arrow">加密隧道</div>
+      <div class="arch-node"><b>自托管服务端（你自己的 VPS / 服务器）</b><span>按规则连接上游矿池 · 分账记录 · 异常线索</span></div>
+      <div class="arch-arrow">按规则转发</div>
+      <div class="arch-node"><b>上游矿池</b><span>以最终支持清单为准</span></div>
     </div>
-    <p class="small" style="margin-top:10px">架构示意，非部署拓扑；具体端口、协议与权限以安装文档为准。</p>
+    <div class="grid g4" style="margin-top:20px">
+      <div class="card"><h3>场端</h3><p>客户端部署在矿场局域网主机或软路由，负责本地矿机发现、管理和流量接入。</p></div>
+      <div class="card"><h3>公网链路</h3><p>场端与服务端通过加密隧道通信；协议与加密边界以技术确认时的说明为准。</p></div>
+      <div class="card"><h3>服务端</h3><p>部署在你自己准备的 VPS 或服务器上，按规则连接上游矿池。</p></div>
+      <div class="card"><h3>你需要</h3><p>具备本地网络 / 服务器运维能力；部署范围与配合事项会在试点前说明。</p></div>
+    </div>
   </div>
 </section>
 
-<!-- FEATURES -->
+<!-- FOUR CAPABILITIES -->
 <section id="features">
   <div class="wrap">
-    <span class="kicker">产品功能</span>
-    <h2>六个模块，覆盖矿场运维全链路</h2>
-    <p class="lead" style="margin-bottom:24px">每一个模块都能单独用；放在一起，数据是通的。</p>
+    <span class="kicker">产品能力</span>
+    <h2>四个能力块，覆盖日常运营闭环</h2>
+    <p class="lead" style="margin-bottom:24px">只写能演示、能核验的部分；具体支持范围以品牌 × 型号 × 固件 × 操作的能力矩阵为准。</p>
     <div class="mod-grid">
 
       <div class="mod">
         <div class="mhead"><span class="ic">⟂</span><h3>加密中转</h3></div>
-        <div class="tagline">矿机到矿池，全程双端加密——不掉线，不裸奔。</div>
-        <ul>
-          <li>ATTP-TLS / ATTP-Z 双端加密，抗 DPI 识别</li>
-          <li>Mux 多路复用 + 心跳自愈：单条连接故障只重建那一条，不整池重置</li>
-          <li>主备上游容灾，掉线自动切换</li>
-          <li>F2Pool 17 条 PoW 主链 + 合并挖矿 / 双挖</li>
-          <li>延迟、算力、拒绝率同屏可观测</li>
-        </ul>
+        <div class="tagline">场端流量不再只靠“明文直连”的默认做法</div>
+        <p class="mtext">矿机流量到本地客户端后，进入场端到服务端的加密隧道，再由服务端转发到上游矿池。适合希望减少链路明文暴露、加强数据链路掌控的运营者。</p>
+        <div class="bound">边界：支持的矿池 / 币种清单与性能数据，以实测结果和最终清单为准；不承诺“规避限速 / 绕过封锁”。</div>
       </div>
 
       <div class="mod">
-        <div class="mhead"><span class="ic">▦</span><h3>多品牌矿机群控</h3></div>
-        <div class="tagline">一个表格，全品牌纳管。</div>
-        <ul>
-          <li>蚂蚁 / 神马 / 阿瓦隆（含水冷）完整控制</li>
-          <li>茉莉 / 金贝 / iPollo / 冰河 / Bitdeer / Auradine / 通用 4028：只读遥测</li>
-          <li>网段扫描自动发现，按「零算力 → 高温 → 正常」分组</li>
-          <li>批量改池 / 改网络 / 重启 / 点灯 / 功耗模式</li>
-          <li>单机详情、故障线索、本地免密进矿机后台</li>
-        </ul>
+        <div class="mhead"><span class="ic">▦</span><h3>跨品牌群控</h3></div>
+        <div class="tagline">不用为了三种矿机，守三套界面</div>
+        <p class="mtext">在一个本地控制台查看、分组和管理多个品牌的矿机；对已支持且经核验的机型，批量执行改池、改网络、重启、点灯等操作，并保留操作结果。</p>
+        <div class="bound">边界：蚂蚁 / 神马 / 阿瓦隆已具备完整控制；茉莉、金贝、iPollo、冰河、Bitdeer、Auradine 与通用 4028 以只读遥测为主。完整支持矩阵以最终清单为准，不写“所有品牌完全控制”。</div>
       </div>
 
       <div class="mod">
-        <div class="mhead"><span class="ic">◔</span><h3>多钱包分账</h3></div>
-        <div class="tagline">比例精确，账本可导出——代管客户问得住。</div>
-        <ul>
-          <li>多钱包自定义分账比例</li>
-          <li>时间片精确执行 + 跨周期累计信用（小比例不被抹零）</li>
-          <li>服务费 worker 与分账 worker 独立统计</li>
-          <li>账本可导出，逐项对账</li>
-        </ul>
+        <div class="mhead"><span class="ic">◔</span><h3>分账与账本</h3></div>
+        <div class="tagline">谁该拿多少，不靠月底手工拼表</div>
+        <p class="mtext">面向多钱包 / 多参与方的矿场，按规则记录分账、服务费与客户分账；规则、统计和异常项放在同一处，方便复核。</p>
+        <div class="bound">边界：具体分账模式、导出字段与精度以实测为准；不写“零误差 / 百分百分准”。</div>
       </div>
 
       <div class="mod">
-        <div class="mhead"><span class="ic">◈</span><h3>固件抽水护盾</h3></div>
-        <div class="tagline">未知钱包，自动返还——改版固件也敢用。</div>
-        <ul>
-          <li>合法钱包白名单 + 多钱包热替换</li>
-          <li>命中未知钱包：优先按同连接 / 矿机真实 IP 返还回原钱包</li>
-          <li>共享 NAT / 冷启动场景回退兜底钱包</li>
-          <li>无需先刷回原厂固件，保护不中断</li>
-          <li>只给证据与边界，不承诺「100% 发现」</li>
-        </ul>
-      </div>
-
-      <div class="mod">
-        <div class="mhead"><span class="ic">▣</span><h3>自托管 · 零依赖</h3></div>
-        <div class="tagline">数据在你自己的服务器，不交给第三方。</div>
-        <ul>
-          <li>纯 Go 标准库，零第三方依赖</li>
-          <li>约 7MB 单文件：Windows 原生托盘 / Linux x86_64 / ARM64 / ARMv7 OpenWrt 软路由</li>
-          <li>源码可见（AeroTunnel Source-Available License 1.0）</li>
-          <li>在线热更新：SHA-256 校验 + 失败回滚</li>
-        </ul>
-      </div>
-
-      <div class="mod">
-        <div class="mhead"><span class="ic">◉</span><h3>可观测 · 告警 · 审计</h3></div>
-        <div class="tagline">故障先于客户发现，操作有记录。</div>
-        <ul>
-          <li>算力 / 温度 / 功耗 / 拒绝率 / 隧道延迟看板</li>
-          <li>故障 Webhook 告警：严重 / 警告分级，恢复通知，防抖不刷屏</li>
-          <li>脱敏 AI 诊断包：一键预览 / 复制 / 下载</li>
-          <li>后台 2FA；多站点任务逐台结果与审计</li>
-        </ul>
+        <div class="mhead"><span class="ic">◈</span><h3>收益异常处置</h3></div>
+        <div class="tagline">收益去向异常时，先让问题看得见</div>
+        <p class="mtext">通过钱包白名单和异常线索，帮助运营者发现不认识的收益去向，并依据已确认的处置流程处理。</p>
+        <div class="bound">当前状态：白名单与异常线索能力仍在验证覆盖范围、误报 / 漏报与处置流程；不承诺“百分百防抽水 / 自动追回”。</div>
       </div>
 
     </div>
   </div>
 </section>
 
-<!-- SHOTS -->
+<!-- SCREENSHOTS -->
 <section id="shots">
   <div class="wrap">
-    <span class="kicker">实际界面</span>
-    <h2>不是 PPT，是已经在跑的界面</h2>
-    <p class="lead">以下截图为 v1.6.9 脱敏演示环境（测试数据），不代表真实现场、钱包或矿工名。</p>
+    <span class="kicker">测试环境界面</span>
+    <h2>先看真实界面，再看试点记录</h2>
+    <p class="lead">以下截图来自 v1.6.9 测试环境的脱敏演示数据，不代表真实客户现场、矿工名或钱包。</p>
     <div class="gallery">
       <div class="shot wide">
         <div class="bar"><i></i><i></i><i></i><span>client · 全品牌矿机群控</span></div>
-        <img src="img/client-fleet-dark.png" alt="全品牌矿机群控" loading="lazy" width="1680" height="1000">
+        <img src="img/client-fleet-dark.png" alt="全品牌矿机群控（测试环境）" loading="lazy" width="1680" height="1000">
         <div class="cap"><b>全品牌矿机群控</b><span>品牌筛选 · 状态分组 · 批量改池 / 重启 / 点灯</span></div>
       </div>
       <div class="shot">
-        <div class="bar"><i></i><i></i><i></i><span>client · 单机详情与诊断</span></div>
-        <img src="img/client-miner-detail-dark.png" alt="单机详情与诊断" loading="lazy" width="1680" height="1000">
-        <div class="cap"><b>单机详情与诊断</b><span>算力 · 温度 · 功耗 · 故障线索 · 诊断包</span></div>
+        <div class="bar"><i></i><i></i><i></i><span>client · 矿机详情与诊断</span></div>
+        <img src="img/client-miner-detail-dark.png" alt="矿机详情与诊断（测试环境）" loading="lazy" width="1680" height="1000">
+        <div class="cap"><b>矿机详情与诊断</b><span>算力 · 温度 · 功耗 · 故障线索 · 诊断包</span></div>
       </div>
       <div class="shot">
-        <div class="bar"><i></i><i></i><i></i><span>client · 加密隧道与中转</span></div>
-        <img src="img/client-tunnel-dark.png" alt="加密隧道与中转" loading="lazy" width="1680" height="1000">
-        <div class="cap"><b>加密隧道与中转</b><span>ATTP 加密 · Mux 自愈 · 延迟与流量</span></div>
+        <div class="bar"><i></i><i></i><i></i><span>client · 加密中转与链路</span></div>
+        <img src="img/client-tunnel-dark.png" alt="加密中转与链路（测试环境）" loading="lazy" width="1680" height="1000">
+        <div class="cap"><b>加密中转与链路</b><span>隧道状态 · 延迟 · 流量</span></div>
       </div>
       <div class="shot">
         <div class="bar"><i></i><i></i><i></i><span>server · 多站点总览</span></div>
-        <img src="img/server-overview-dark.png" alt="服务端多站点总览" loading="lazy" width="1680" height="1000">
+        <img src="img/server-overview-dark.png" alt="服务端多站点总览（测试环境）" loading="lazy" width="1680" height="1000">
         <div class="cap"><b>服务端 · 多站点总览</b><span>站点 · 矿机 · 算力 · 故障汇总</span></div>
       </div>
       <div class="shot">
         <div class="bar"><i></i><i></i><i></i><span>server · 分账与规则</span></div>
-        <img src="img/server-rules-dark.png" alt="服务端分账与规则" loading="lazy" width="1680" height="1000">
-        <div class="cap"><b>分账与规则</b><span>多钱包比例 · 主备上游 · 服务费分离统计</span></div>
+        <img src="img/server-rules-dark.png" alt="服务端分账与规则（测试环境）" loading="lazy" width="1680" height="1000">
+        <div class="cap"><b>分账与规则</b><span>规则记录 · 统计分列 · 复核入口</span></div>
       </div>
     </div>
-  </div>
-</section>
-
-<!-- COMPARE -->
-<section id="compare">
-  <div class="wrap">
-    <span class="kicker">为什么不继续拼凑</span>
-    <h2>传统拼凑方案 vs AeroTunnel</h2>
-    <div class="tblwrap">
-      <table class="cmp">
-        <thead><tr><th>维度</th><th>传统拼凑方案</th><th>AeroTunnel</th></tr></thead>
-        <tbody>
-          <tr><td>工具数量</td><td>中转 1 套 + 品牌群控 2–3 套 + 对账 Excel</td><td>1 个单文件 + 1 个控制台</td></tr>
-          <tr><td>混跑管理</td><td>开多个后台，逐台点</td><td>一个表格，批量操作</td></tr>
-          <tr><td>矿池链路</td><td>明文直连，或手工搭代理</td><td>双端加密 + Mux 自愈 + 主备容灾</td></tr>
-          <tr><td>分账对账</td><td>Excel 手工算，容易对不齐</td><td>规则分账、时间片精确执行、可导出</td></tr>
-          <tr><td>固件抽水</td><td>刷回原厂 / 停机 / 认栽</td><td>白名单护盾 + 未知钱包自动返还</td></tr>
-          <tr><td>数据存放</td><td>第三方云后台</td><td>你自己的服务器，自托管</td></tr>
-          <tr><td>多站点</td><td>各场各管，汇总靠日报</td><td>服务端统一纳管，任务逐台结果与审计</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <p class="small" style="margin-top:10px">对比的是「工作方式与工具形态」，不点名具体竞品；没有同条件实测前不做优劣结论。</p>
   </div>
 </section>
 
 <!-- FIT -->
 <section id="fit">
   <div class="wrap">
-    <span class="kicker">适合谁</span>
-    <h2>先说清楚：适合谁，不适合谁</h2>
+    <span class="kicker">适用场景</span>
+    <h2>给谁用，不给谁用</h2>
     <div class="fit">
       <div class="card good">
         <h3>适合</h3>
         <ul>
-          <li>50 台以上、两个品牌以上混跑的矿场</li>
-          <li>代管 / 托管团队：多钱包分账、要对账</li>
-          <li>多站点、需要总部统一看板与任务审计</li>
-          <li>用过第三方 / 改版固件，担心被抽水</li>
-          <li>跨境线路差、中转被限速或掉线</li>
-          <li>想自托管，数据不交给第三方云</li>
+          <li>同时运行两种及以上品牌 / 固件、需要统一运维的混合品牌矿场</li>
+          <li>有多钱包分账、对账或收益异常排查需求的矿场运营者</li>
+          <li>管理多个场地的代管团队（多租户、权限能力以最终方案为准）</li>
         </ul>
       </div>
       <div class="card bad">
-        <h3>不适合</h3>
+        <h3>暂时不适合</h3>
         <ul>
-          <li>只有一两台矿机，先把电费赚回来更实际</li>
-          <li>不想自己维护服务器 / 主机的团队</li>
-          <li>要「匿名、绕过监管、不可检测」——我们不做这类方案</li>
-          <li>想要「100% 发现 / 追回抽水」的承诺——我们只给证据、机制与边界</li>
+          <li>只有一两台矿机、希望完全免运维的个人</li>
+          <li>不愿意自行准备 / 维护服务器和网络的团队</li>
+          <li>想利用它规避监管、隐藏流量用途或获取匿名收益的人</li>
         </ul>
       </div>
     </div>
   </div>
 </section>
 
+<!-- EVIDENCE -->
+<section id="evidence">
+  <div class="wrap">
+    <span class="kicker">证据与试点</span>
+    <h2>先看可复现的记录，再决定是否扩大</h2>
+    <p class="lead">我们不在这里放无法核验的提升数字。试点完成后，这里会展示经客户授权、脱敏并与基线对比的结果；没有授权就不展示客户名称、矿工信息或收益数据。</p>
+    <div class="grid g3" style="margin-top:22px">
+      <div class="card"><span class="num">准备中</span><h3>3 分钟操作演示</h3><p>测试环境的真实操作录屏，脱敏后上线（批量改池、重启、点灯等）。</p></div>
+      <div class="card"><span class="num">整理中</span><h3>部署与数据流说明</h3><p>写清哪些数据在本地 / 自有服务器、哪些经过公网，以及外联清单。</p></div>
+      <div class="card"><span class="num">待完成</span><h3>同条件实测报告</h3><p>没有同条件实测前不做优劣结论，也不设对比入口。</p></div>
+    </div>
+    <div class="note">现阶段可以先看：上面的测试环境界面截图 + 下方免费资料（12 项自查清单、对账计算器）。现有客户案例：暂无（有授权才会发）。</div>
+  </div>
+</section>
+
 <!-- PRICING -->
 <section id="pricing">
   <div class="wrap">
-    <span class="kicker">价格与开始方式</span>
-    <h2>先体检 / 陪跑，觉得值再长期用</h2>
-    <p class="lead" style="margin-bottom:26px">USD 计价，USDT（TRC20）优先，也可支付宝 / 微信。价格与范围为当前测试锚点，最终以确认单为准。</p>
-    <div class="grid g4">
+    <span class="kicker">计费与试点</span>
+    <h2>先把费用和边界说清</h2>
+    <p class="lead" style="margin-bottom:26px">以下为收费结构与口径说明；未确认的数字与条款不出现在本页，一切以最终书面方案为准。</p>
+    <div class="grid g3">
       <div class="card price hot">
-        <span class="tag">先看问题</span>
-        <h3>矿场收益体检</h3>
-        <div class="amount">$199 <small>/ 次</small> <span class="old">$299</span></div>
+        <span class="tag">基础</span>
+        <h3>中转基础版</h3>
+        <div class="amount">0.2% <small>服务费锚点</small></div>
         <ul>
-          <li>前 5 家体验价，正价 $299</li>
-          <li>48h 报告 + 30 分钟解读</li>
-          <li>对账 / 配置 / 固件线索 / 修复清单</li>
-          <li>不索要私钥，7 天不满意全退</li>
+          <li>计费基数、结算方式与是否设最低月费：以最终确认的方案为准</li>
+          <li>包含加密中转、单站基础群控与基础异常告警（功能边界以最终清单为准）</li>
+          <li>不声称“零手续费 / 全包 / 永久 0.2%”</li>
         </ul>
       </div>
       <div class="card price">
-        <h3>上线陪跑</h3>
-        <div class="amount">$999 <small>/ 站</small></div>
+        <h3>运营 Pro（试点中）</h3>
+        <div class="amount" style="font-size:22px">预约获取试点方案</div>
         <ul>
-          <li>部署 / 迁移 + 群控与分账配置</li>
-          <li>Pro 首月 + 30 天陪跑</li>
-          <li>先并行、可回退</li>
-          <li>体检费全额抵扣</li>
+          <li>面向多站点、多人协作、分账账本 / 审计或 SLA 需求</li>
+          <li>价格档位、包含项与是否叠加：确认前只提供试点方案，不在公开页报价</li>
+          <li>按站点或按规模计费，以试点方案为准</li>
         </ul>
       </div>
       <div class="card price">
-        <h3>Pro 订阅</h3>
-        <div class="amount">$99–699 <small>/ 站 / 月</small></div>
+        <h3>试点方式</h3>
+        <div class="amount" style="font-size:22px">小范围并行</div>
         <ul>
-          <li>$99 / $299 / $699 按规模档位</li>
-          <li>多站点、权限、审计账本</li>
-          <li>优先支持</li>
-          <li>月毛产出约 $12 万起</li>
-        </ul>
-      </div>
-      <div class="card price">
-        <h3>基础加密中转</h3>
-        <div class="amount">0.2% <small>起</small></div>
-        <ul>
-          <li>不按矿机数量收基础群控授权</li>
-          <li>具体计费口径以试点方案为准</li>
-          <li>不承诺永久条款</li>
+          <li>通常从一个场地、一组代表性矿机开始</li>
+          <li>并行验证后再决定是否扩大</li>
+          <li>试点费用、期限、双方责任与退出条件在启动前写入方案</li>
         </ul>
       </div>
     </div>
+    <div class="cta-row" style="margin-top:22px">
+      <a class="btn btn-primary" href="#contact">预约 20 分钟运营诊断</a>
+      <a class="btn btn-ghost" href="mailto:yujie55555@gmail.com?subject=AeroTunnel%20%E8%AE%A1%E8%B4%B9%E5%8F%A3%E5%BE%84%E5%92%A8%E8%AF%A2">咨询计费口径</a>
+    </div>
+  </div>
+</section>
+
+<!-- SECURITY -->
+<section id="security">
+  <div class="wrap">
+    <span class="kicker">安全与数据边界</span>
+    <h2>控制权留在自己手里，边界写在明面上</h2>
+    <p class="lead">AeroTunnel Mining 采用自托管部署：服务端部署由客户掌控，客户端运行在客户自己场内的主机或软路由上。</p>
+    <div class="grid g2" style="margin-top:22px">
+      <div class="card">
+        <h3>我们会在试点前讲清楚</h3>
+        <ul>
+          <li>哪些配置、日志与矿机信息只保存在本地 / 自有服务器？</li>
+          <li>哪些数据会经过公网或第三方服务？更新、证书、结算是否外联？</li>
+          <li>需要开放哪些端口、谁拥有管理员权限、如何备份和回滚？</li>
+          <li>是否收集遥测？默认开还是关，能否完全关闭？</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>隐私原则</h3>
+        <ul>
+          <li>官网预约不要求填写私钥、助记词、矿机后台密码或完整钱包地址</li>
+          <li>不会通过社交平台私聊索要验证码、私钥，或要求直接转账</li>
+          <li>真实界面演示只用测试环境或脱敏数据</li>
+        </ul>
+      </div>
+    </div>
+    <div class="note">数据流核验完成前，我们不写“数据绝不出本地 / 零遥测 / 完全离线”；也从不把“纯 Go、零依赖、单文件”说成“绝对安全”。</div>
   </div>
 </section>
 
@@ -330,14 +297,14 @@
     <span class="kicker">常见问题</span>
     <h2>你可能想先问清楚的事</h2>
     <div style="margin-top:22px;max-width:920px">
-      <details open><summary>需要什么硬件 / 系统？</summary><p>矿场侧一台常开的 Windows / Linux 主机（或 OpenWrt 软路由），装客户端；服务端一台你自己的 VPS 跑单文件。Windows 客户端带原生托盘，Linux 支持 x86_64 / ARM64 / ARMv7。</p></details>
-      <details><summary>支持哪些矿机？</summary><p>蚂蚁、神马、阿瓦隆（含水冷）完整控制；茉莉、金贝、iPollo、冰河、Bitdeer、Auradine 与通用 4028 只读遥测；只读品牌会在界面和报告里明确标注能力边界。</p></details>
-      <details><summary>数据放在哪？会不会上传到你们的服务器？</summary><p>自托管：服务端跑在你自己（或你指定）的 VPS 上，数据与日志留在你的机器里；客户端直连矿机局域网。我们不运营云端后台。</p></details>
-      <details><summary>会碰我的钱包、私钥吗？</summary><p>不索要私钥、助记词、矿池或后台密码。钱包白名单 / 分账规则只保存地址和比例；涉及钱包的操作由你在自己的后台完成。</p></details>
-      <details><summary>固件抽水护盾，真能返还吗？</summary><p>机制是：配置合法钱包白名单后，一旦连接出现未知钱包，优先按同连接 / 矿机真实 IP 把算力切换回你的钱包；共享 NAT 或冷启动时回退到兜底钱包。我们只给机制、证据与边界，不承诺「100% 发现 / 追回」。</p></details>
-      <details><summary>和现有中转 / 群控能一起用吗？</summary><p>可以先并行：保留原方案，AeroTunnel 作为第二路接入验证，再逐批切换；部署前备份，出问题可回退。</p></details>
-      <details><summary>怎么收费？</summary><p>体检 $199（前 5 家，正价 $299）→ 上线陪跑 $999/站（体检费全额抵扣）→ Pro $99 / $299 / $699 每站每月 → 基础加密中转 0.2% 起（试点口径以确认单为准）。</p></details>
-      <details><summary>AeroTunnel 是开源软件吗？</summary><p>源码可见、非开源（AeroTunnel Source-Available License 1.0）：允许查看、构建与自用；禁止去除 0.2% 服务费率、未经授权的分发或转售。商用授权与技术支持请联系我们。</p></details>
+      <details open><summary>0.2% 到底按什么算？</summary><p>基础中转服务费以 0.2% 为锚点；计费基数、结算时点与币种、是否设最低月费，以最终确认的方案为准。确认前我们不做具体计算口径的承诺。</p></details>
+      <details><summary>我的矿机品牌 / 型号能用吗？</summary><p>蚂蚁、神马、阿瓦隆已具备完整控制；茉莉、金贝、iPollo、冰河、Bitdeer、Auradine 与通用 4028 以只读遥测为主。支持范围以「品牌 × 型号 × 固件 × 操作」的能力矩阵为准，不写“全部支持”。</p></details>
+      <details><summary>需要把私钥或矿机后台密码交给你们吗？</summary><p>不需要，也不会索要私钥、助记词、后台密码。产品为自托管部署，权限与支持人员可见范围会在技术确认时说明。</p></details>
+      <details><summary>这是 VPN 吗？可以隐藏流量、规避监控吗？</summary><p>不是 VPN，也不是匿名工具。我们的定位是矿场运营软件，讨论的是传输加密与数据链路控制，不承诺规避监管或隐藏流量用途。</p></details>
+      <details><summary>和 VIPORMiner 有什么区别？</summary><p>没有同条件实测前，我们不做优劣结论。可以先领取中性的迁移检查清单，自己对比后再决定。</p></details>
+      <details><summary>需要我自己准备服务器吗？</summary><p>需要。服务端部署在你自己准备的 VPS 或服务器上，需要具备本地网络 / 服务器运维能力；具体部署前提、维护责任与配合事项在试点前确认。</p></details>
+      <details><summary>可以先试一小部分矿机吗？</summary><p>建议以小范围并行试点开始；具体矿机数量、期限、费用与退出条件以试点方案为准。</p></details>
+      <details><summary>异常抽水真的能自动追回吗？</summary><p>不承诺“所有场景自动追回”。目前能说明的是：钱包白名单与异常线索帮助你先看清收益去向；覆盖范围、误报 / 漏报与处置流程仍在验证中，具体以确认过的方案为准。</p></details>
     </div>
   </div>
 </section>
@@ -346,19 +313,19 @@
 <section id="contact" class="cta-final">
   <div class="wrap">
     <span class="kicker">开始</span>
-    <h2>先聊聊你的场子</h2>
-    <p class="lead">20 分钟演示：看真实界面、讲清你的品牌组合和链路，判断值不值得上。不合适我们直接说。</p>
+    <h2>先带着你的现场问题聊 20 分钟</h2>
+    <p class="lead">告诉我们矿机品牌、场地规模和最头疼的一步。我们会先判断是否适合，不适合会直接说；如果适合，再一起确认一次小范围试点的范围与费用。</p>
     <div class="cta-row">
-      <a class="btn btn-primary" href="mailto:yujie55555@gmail.com?subject=AeroTunnel%20%E6%BC%94%E7%A4%BA%E9%A2%84%E7%BA%A6">发邮件预约演示 →</a>
-      <a class="btn btn-ghost" href="https://github.com/jet55555/AeroTunnel" rel="noopener">看 GitHub 仓库</a>
+      <a class="btn btn-primary" href="mailto:yujie55555@gmail.com?subject=%E8%BF%90%E8%90%A5%E8%AF%8A%E6%96%AD%E9%A2%84%E7%BA%A6">预约 20 分钟运营诊断 →</a>
+      <a class="btn btn-ghost" href="#pricing">先看计费与试点</a>
     </div>
     <div class="contact-line">
       <span>邮箱：<a href="mailto:yujie55555@gmail.com">yujie55555@gmail.com</a></span>
       <span>QQ：<strong>3440413</strong></span>
-      <span>GitHub：<a href="https://github.com/jet55555" rel="noopener">@jet55555</a></span>
+      <span>GitHub：<a href="https://github.com/jet55555/AeroTunnel" rel="noopener">jet55555/AeroTunnel</a></span>
     </div>
-    <div class="note" style="text-align:left;max-width:820px;margin:26px auto 0">防骗提示：我们不会主动私聊催你付款，不会索要私钥 / 助记词 / 验证码。任何要你私钥、助记词、验证码或远程看钱包的，都是骗子。</div>
-    <p class="small" style="margin-top:16px">边界：AeroTunnel 只做传输加密、群控、分账与异常返还；不做「匿名 / 绕过监管 / 不可检测」方案；不承诺 100% 发现抽水或追回。</p>
+    <div class="note" style="text-align:left;max-width:820px;margin:26px auto 0">免费资料：<a href="https://jet55555.github.io/aerotunnel-audit/checklist.html">《混合品牌矿场 12 项自查清单》</a> · <a href="https://jet55555.github.io/aerotunnel-audit/calc.html">对账计算器（本地计算）</a></div>
+    <p class="small" style="margin-top:16px">边界：不做匿名 / 规避监管类方案；不承诺 100% 发现抽水或追回；不索要私钥、助记词、验证码。费率、支持范围和试点条件以最终方案为准。</p>
   </div>
 </section>
 
@@ -367,10 +334,10 @@
 <footer>
   <div class="wrap">
     <div class="frow">
-      <div>© 2026 AeroTunnel · 自托管矿场运维系统</div>
+      <div>© 2026 AeroTunnel Mining · 自托管矿场运营控制台</div>
       <div><a href="https://github.com/jet55555/AeroTunnel" rel="noopener">GitHub</a> · <a href="https://jet55555.github.io/aerotunnel-audit/checklist.html">12 项自查清单</a> · <a href="https://jet55555.github.io/aerotunnel-audit/calc.html">对账计算器</a></div>
     </div>
-    <div class="disc">本页为内容重构预览稿（v2）。截图来自 v1.6.9 脱敏演示环境，不代表真实现场数据；功能以实际版本与安装文档为准。</div>
+    <div class="disc">本页为内容重构预览稿（v2.1），依据《ai-studio-kit 软件推广资料包》（产品事实卡 / 定位信息屋 / 独立站文案草案 / 合规清单）改写。截图来自 v1.6.9 测试环境的脱敏演示数据，不代表真实客户现场；功能、计费与支持范围以最终确认的方案为准。</div>
   </div>
 </footer>
 
